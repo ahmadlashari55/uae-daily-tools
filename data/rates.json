@@ -1,0 +1,75 @@
+{
+  "aed_to_pkr": {
+    "default_rate": 75.25,
+    "default_rate_note": "SBP interbank reference rate — used for all PKR results on this site.",
+    "interbank": 75.25,
+    "interbank_date": "2026-12-04",
+    "interbank_source": "State Bank of Pakistan (interbank closing rate)",
+    "nbp_date": "2026-12-04",
+    "nbp_source": "National Bank of Pakistan rate sheet (TT, up to USD 5,000)",
+    "nbp_tt_buying": 75.22,
+    "nbp_tt_selling": 75.36,
+    "open_market_buying": 75.7,
+    "open_market_date": "2026-12-05",
+    "open_market_selling": 76.3,
+    "open_market_source": "Open market, Exchange Companies Association of Pakistan (ECAP) close",
+    "interbank_date_label": "4 Dec 2026"
+  },
+  "base_url": "https://ahmadlashari55.github.io/uae-daily-tools/",
+  "calculation_version": "1.0",
+  "gold": {
+    "aed_per_gram": {
+      "18K": 348.0,
+      "21K": 406.0,
+      "22K": 423.5,
+      "24K": 457.25
+    },
+    "source": "Dubai City of Gold, via Al Romaizan",
+    "source_url": "https://alromaizan.com/gold-rates",
+    "spot_24k_per_gram": 447.64,
+    "spot_source": "Forexuro spot gold (XAU/USD), 6 Dec 2026, 08:15 GST",
+    "spot_source_url": "https://forexuro.com/gold-rate-today-uae",
+    "tola_grams": 11.664,
+    "type": "Dubai shop reference rate per gram — gold only. Excludes making charges and 5% VAT.",
+    "updated": "2026-12-06T08:00:00+04:00",
+    "updated_label": "6 Dec 2026, 08:00 GST",
+    "vat_note": "In the UAE, 5% VAT applies to making charges on jewellery, not to the gold value itself.",
+    "vat_percent": 5
+  },
+  "gratuity": {
+    "cap_years_basic": 2,
+    "daily_wage_divisor": 30,
+    "days_after_5_years": 30,
+    "days_first_5_years": 21,
+    "divisor_note": "The law sets 21 and 30 days' wage per year but does not prescribe a divisor. Monthly basic salary divided by 30 is the common convention used by MOHRE's own calculator and the market. Article 67 treats a month as 30 days and a year as 365 days.",
+    "last_checked": "2026-12-06",
+    "law": "Federal Decree-Law No. 33 of 2021, Article 51",
+    "law_url": "https://u.ae/en/information-and-services/jobs/employment-in-the-private-sector/end-of-service-benefits",
+    "min_service_years": 1,
+    "mohre_url": "https://www.mohre.gov.ae/en/home.aspx",
+    "payment_within_days": 14
+  },
+  "last_updated": "2026-12-06",
+  "prayer_fallback": {
+    "api": "https://api.aladhan.com/v1/timingsByCity",
+    "city": "Dubai",
+    "country": "United Arab Emirates",
+    "date": "2026-12-06",
+    "date_label": "Sunday, 6 December 2026",
+    "hijri": "26 Jumada al-Akhirah 1448",
+    "method": "Aladhan method 4 (Umm Al-Qura University, Makkah)",
+    "method_id": 4,
+    "note": "Fallback times for 6 Dec 2026, fetched live from the Aladhan API on 6 Dec 2026. Shown only if the live API cannot be reached. Official UAE prayer times are published by the General Authority of Islamic Affairs (Awqaf); times can differ by a few minutes by mosque and emirate.",
+    "times": {
+      "Asr": "15:09",
+      "Dhuhr": "12:10",
+      "Fajr": "05:27",
+      "Imsak": "05:17",
+      "Isha": "18:59",
+      "Maghrib": "17:29",
+      "Sunrise": "06:51",
+      "Sunset": "17:29"
+    }
+  },
+  "site": "UAE Daily Tools"
+}
