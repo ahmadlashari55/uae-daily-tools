@@ -74,7 +74,7 @@
     var el = document.getElementById(resultId);
     if (!el) return;
     var text = el.innerText || el.textContent;
-    var done = function () { toast("Result copy ho gaya!"); };
+    var done = function () { toast("Result copied!"); };
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text); done(); });
     } else { fallbackCopy(text); done(); }
@@ -106,7 +106,7 @@
     var btns = box.querySelector(".fb-btns");
     function showSaved(v) {
       if (btns) btns.style.display = "none";
-      if (thanks) { thanks.style.display = "block"; thanks.textContent = v === "yes" ? "Shukriya! Aap ki feedback save ho gayi." : "Shukriya — hum is page ko behtar banayenge."; }
+      if (thanks) { thanks.style.display = "block"; thanks.textContent = v === "yes" ? "Thank you! Your feedback has been saved." : "Thank you — we'll work on improving this page."; }
     }
     if (saved) showSaved(saved);
     box.querySelectorAll("button[data-vote]").forEach(function (b) {
