@@ -39,7 +39,9 @@
     var p = window.location.pathname;
     return p.indexOf("/gold-rate/") > -1 || p.indexOf("/prayer-times-dubai/") > -1 ||
       p.indexOf("/uae-gratuity-calculator/") > -1 || p.indexOf("/uae-visa-fee-calculator/") > -1 ||
-      p.indexOf("/aed-to-pkr-converter/") > -1 || p.indexOf("/dewa-bill-estimator/") > -1
+      p.indexOf("/aed-to-pkr-converter/") > -1 || p.indexOf("/dewa-bill-estimator/") > -1 ||
+      p.indexOf("/uae-vat-calculator/") > -1 || p.indexOf("/uae-fuel-price-calculator/") > -1 ||
+      p.indexOf("/salik-toll-calculator/") > -1 || p.indexOf("/zakat-calculator/") > -1
       ? "../data/rates.json" : "data/rates.json";
   }
   function loadRates(cb) {
