@@ -4,7 +4,7 @@ Free daily tools for UAE expats — Dubai gold rate, prayer times, gratuity calc
 
 **Live site:** https://ahmadlashari55.github.io/uae-daily-tools/
 
-## Tools (v1 + v2 + v3 — 10 live)
+## Tools (v1 + v2 + v3 + v4 — 14 live)
 
 | Tool | Page |
 |---|---|
@@ -18,8 +18,12 @@ Free daily tools for UAE expats — Dubai gold rate, prayer times, gratuity calc
 | UAE Fuel Price Calculator (Dec 2026) | `/uae-fuel-price-calculator/` |
 | Salik Toll Calculator | `/salik-toll-calculator/` |
 | Zakat Calculator | `/zakat-calculator/` |
+| UAE Overstay Fine Calculator (AED 50/day) | `/overstay-fine-calculator/` |
+| UAE Leave Salary Calculator (Article 29) | `/leave-salary-calculator/` |
+| UAE Overtime Calculator (Article 19) | `/overtime-calculator/` |
+| UAE Final Settlement Calculator (Articles 51 + 53) | `/final-settlement-calculator/` |
 
-Coming next (v4): Overstay Fine Calculator, Leave Salary Calculator, Overtime Calculator, Final Settlement Calculator, Hijri Date Converter.
+Coming next: Hijri Date Converter.
 
 ## Rates — how they are updated
 
@@ -35,6 +39,10 @@ All rates live in one file: [`data/rates.json`](data/rates.json).
 - **Fuel (December 2026, announced 30 Nov 2026, valid 1–31 Dec 2026):** Super 98 AED 3.28, Special 95 AED 3.16, E-Plus 91 AED 3.09, Diesel AED 4.24 per litre (all incl. 5% VAT). Next update: January 2027 prices announced 31 Dec 2026. Source: UAE Fuel Price Committee (MoEI), via Gulf Business.
 - **Salik (incl. 5% VAT from 1 Jun 2026):** Peak AED 6.30 (Mon–Sat 6–10am & 4–8pm), off-peak AED 4.20 (10am–4pm & 8pm–1am), Sunday flat AED 4.20 (6am–1am), free 1–6am daily. 10 gates. Al Safa North+South (and Al Mamzar North+South) in one direction within one hour = charged once. Variable pricing since 31 Jan 2025. Sources: dubai.ae + Gulf News 22 May 2026 (salik.ae returned 403 to the text fetcher — re-check in a live browser). Last checked 6 Dec 2026.
 - **Zakat:** 2.5% of zakatable wealth held for one lunar year. Nisab: 85 g gold = AED 38,568.75 (85 × 453.75, site gold rate 7 Dec 2026) or 595 g silver = AED 3,254.65 (595 × 5.47, MeltValue indicative silver price 6 Dec 2026 — silver price is source-dependent, AED 5.14–5.49/g that week, editable on the page). Scholars differ on gold vs silver nisab; page defaults to gold per UAE Awqaf. Last checked 7 Dec 2026.
+- **Overstay fine:** flat AED 50/day for visit, tourist and residence visas, no cap. Visit/tourist: no grace period. Residence grace by category — ICP: 180 days Golden/Green/Blue + families, 90 days skilled levels 1–3 + property owners, 60 days guarantor/host permits, 30 days all other; GDRFA Dubai states 60 days for most residence categories (conflict flagged on the page). Exit permit (over 30 days overstay) commonly quoted ~AED 250–300 — estimate, not added to the total. Last checked 7 Dec 2026.
+- **Leave salary (Article 29):** 30 calendar days/year after 1 year; 2 days/month for 6–12 months; none under 6 months; pro-rata part-year at end. Leave taken: full wage (basic + allowances). Encashment at end: basic salary only (Art. 29(9), Reg. Art. 19(2)). Daily rate = monthly ÷ 30. Carry forward max 50% (Reg. Art. 19(1)). Last checked 7 Dec 2026.
+- **Overtime (Articles 17, 19, 67):** normal max 8 hrs/day, 48/week (Ramadan 6/day, 36/week). OT max 2 hrs/day, total ≤144 hrs/3 weeks. Day OT 1.25×, night OT (10 PM–4 AM) 1.5× except shift workers (1.25×); rest day / public holiday: day off or day's wage + 50%. Hourly rate = basic ÷ 30 ÷ 8 — convention (law prescribes no hourly formula). Night window is 10 PM, NOT 9 PM (old repealed law). Last checked 7 Dec 2026.
+- **Final settlement (Articles 13(12), 25, 29(9), 43(3), 51, 53):** unpaid salary (full wage ÷ 30 × days) + gratuity (Art. 51) + unused leave (basic ÷ 30 × days) + notice pay (full wage for unserved days) + return ticket (employer pays unless worker joins another employer or termination was worker's fault) + other dues − lawful deductions only (Art. 25). Payable within 14 days (Art. 53). DIFC uses DEWS, not this formula. Last checked 7 Dec 2026.
 
 Every tool page shows its source and last-checked date. Update `data/rates.json` each morning and the whole site picks up the new rates.
 

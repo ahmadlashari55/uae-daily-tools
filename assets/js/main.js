@@ -41,7 +41,9 @@
       p.indexOf("/uae-gratuity-calculator/") > -1 || p.indexOf("/uae-visa-fee-calculator/") > -1 ||
       p.indexOf("/aed-to-pkr-converter/") > -1 || p.indexOf("/dewa-bill-estimator/") > -1 ||
       p.indexOf("/uae-vat-calculator/") > -1 || p.indexOf("/uae-fuel-price-calculator/") > -1 ||
-      p.indexOf("/salik-toll-calculator/") > -1 || p.indexOf("/zakat-calculator/") > -1
+      p.indexOf("/salik-toll-calculator/") > -1 || p.indexOf("/zakat-calculator/") > -1 ||
+      p.indexOf("/overstay-fine-calculator/") > -1 || p.indexOf("/leave-salary-calculator/") > -1 ||
+      p.indexOf("/overtime-calculator/") > -1 || p.indexOf("/final-settlement-calculator/") > -1
       ? "../data/rates.json" : "data/rates.json";
   }
   function loadRates(cb) {
