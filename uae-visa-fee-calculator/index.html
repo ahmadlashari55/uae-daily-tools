@@ -34,7 +34,7 @@
 <p class="trust-stamp">Source: <a href="https://icp.gov.ae/en/services-details?serviceid=64afe3c1035448005bd52e60" target="_blank" rel="noopener">ICP fee schedules</a> + <a href="https://gdrfad.gov.ae/en/services/f9e586fe-0642-11ec-0320-0050569629e8" target="_blank" rel="noopener">GDRFA Dubai</a> · Last checked: 6 Dec 2026 · Calculation version 1.0</p>
 <div class="answer-box">
 <p><b>Short answer:</b> In Dubai (GDRFA), the government fee for a 2-year visa for one family member is about <b>AED 1,020</b>: entry permit 210 + residence permit 240 + medical 270 + Emirates ID 300. Insurance is separate.</p>
-<p><b>Example:</b> A family visa for 2 members in Dubai (2 years, coming from outside the UAE), including the insurance estimate = <b>AED 3,340</b> (about <b>Rs 251,335</b>).</p>
+<p><b>Example:</b> A family visa for 2 members in Dubai (2 years, coming from outside the UAE), including the insurance estimate = <b>AED 3,340</b> (about <b>Rs 251,302</b>).</p>
 </div>
 
 <label for="authority">Visa authority (which emirate is the visa for?):</label>
@@ -89,7 +89,7 @@
 <li><b>Visit visas are different.</b> ICP single entry: 30 days AED 300, 60 days AED 400; multiple entry costs more (issuance AED 200/month). GDRFA Dubai single entry: 30 days AED 210, 60 days AED 315; multiple entry: 30 days AED 315, 60 days AED 525. No Emirates ID or medical test for visit visas.</li>
 </ol>
 <h2>Worked Example — Dubai Family Visa, 2 Members, 2 Years</h2>
-<p>Authority: GDRFA Dubai. Family outside the UAE. Entry permits: 210 × 2 = <b>AED 420</b>. Residence permits (2 years): 240 × 2 = <b>AED 480</b>. Emirates ID (2 years: 100 × 2 + 100): 300 × 2 = <b>AED 600</b>. Medical test (standard): 270 × 2 = <b>AED 540</b>. Health insurance (Dubai basic, estimate): 650 × 2 = <b>AED 1,300</b>. Total = 420 + 480 + 600 + 540 + 1,300 = <b>AED 3,340</b>. In PKR (SBP interbank Rs 75.25 per AED, 4 Dec 2026): <b>Rs 251,335</b>. Government fees alone (without insurance) = AED 2,040 — about AED 1,020 per person. Press "Try Example" above — the calculator shows exactly these numbers. Typing-centre / Amer charges are not included.</p>
+<p>Authority: GDRFA Dubai. Family outside the UAE. Entry permits: 210 × 2 = <b>AED 420</b>. Residence permits (2 years): 240 × 2 = <b>AED 480</b>. Emirates ID (2 years: 100 × 2 + 100): 300 × 2 = <b>AED 600</b>. Medical test (standard): 270 × 2 = <b>AED 540</b>. Health insurance (Dubai basic, estimate): 650 × 2 = <b>AED 1,300</b>. Total = 420 + 480 + 600 + 540 + 1,300 = <b>AED 3,340</b>. In PKR (SBP interbank Rs 75.24 per AED, 7 Dec 2026): <b>Rs 251,302</b>. Government fees alone (without insurance) = AED 2,040 — about AED 1,020 per person. Press "Try Example" above — the calculator shows exactly these numbers. Typing-centre / Amer charges are not included.</p>
 <h2>What This Page Does NOT Cover</h2>
 <ul>
 <li><b>Typing-centre / Amer-centre / agency charges</b> — roughly AED 15–200 per transaction, and AED 535–750 for a status change with typing. These are separate from official fees.</li>
@@ -144,7 +144,7 @@ var VISA = {
   eidPerYear: 100, eidSmart: 100,
   workPermitApplication: 50
 };
-var AED_PKR = 75.25, AED_PKR_LABEL = "SBP interbank reference, 4 Dec 2026";
+var AED_PKR = 75.24, AED_PKR_LABEL = "SBP interbank reference, 7 Dec 2026";
 function num(id){ var v=parseFloat(document.getElementById(id).value); return isNaN(v)||v<0?0:v; }
 function sel(id){ return document.getElementById(id).value; }
 function syncRows(){
