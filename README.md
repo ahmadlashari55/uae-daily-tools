@@ -4,7 +4,7 @@ Free daily tools for UAE expats — Dubai gold rate, prayer times, gratuity calc
 
 **Live site:** https://ahmadlashari55.github.io/uae-daily-tools/
 
-## Tools (v1 + v2 + v3 + v4 — 14 live)
+## Tools (v1 + v2 + v3 + v4 + Hijri — 15 live)
 
 | Tool | Page |
 |---|---|
@@ -22,8 +22,9 @@ Free daily tools for UAE expats — Dubai gold rate, prayer times, gratuity calc
 | UAE Leave Salary Calculator (Article 29) | `/leave-salary-calculator/` |
 | UAE Overtime Calculator (Article 19) | `/overtime-calculator/` |
 | UAE Final Settlement Calculator (Articles 51 + 53) | `/final-settlement-calculator/` |
+| Hijri Date Converter (Umm al-Qura, both directions) | `/hijri-date-converter/` |
 
-Coming next: Hijri Date Converter.
+All planned tools are now live — nothing remains in the coming-next list.
 
 ## Rates — how they are updated
 
@@ -43,6 +44,7 @@ All rates live in one file: [`data/rates.json`](data/rates.json).
 - **Leave salary (Article 29):** 30 calendar days/year after 1 year; 2 days/month for 6–12 months; none under 6 months; pro-rata part-year at end. Leave taken: full wage (basic + allowances). Encashment at end: basic salary only (Art. 29(9), Reg. Art. 19(2)). Daily rate = monthly ÷ 30. Carry forward max 50% (Reg. Art. 19(1)). Last checked 7 Dec 2026.
 - **Overtime (Articles 17, 19, 67):** normal max 8 hrs/day, 48/week (Ramadan 6/day, 36/week). OT max 2 hrs/day, total ≤144 hrs/3 weeks. Day OT 1.25×, night OT (10 PM–4 AM) 1.5× except shift workers (1.25×); rest day / public holiday: day off or day's wage + 50%. Hourly rate = basic ÷ 30 ÷ 8 — convention (law prescribes no hourly formula). Night window is 10 PM, NOT 9 PM (old repealed law). Last checked 7 Dec 2026.
 - **Final settlement (Articles 13(12), 25, 29(9), 43(3), 51, 53):** unpaid salary (full wage ÷ 30 × days) + gratuity (Art. 51) + unused leave (basic ÷ 30 × days) + notice pay (full wage for unserved days) + return ticket (employer pays unless worker joins another employer or termination was worker's fault) + other dues − lawful deductions only (Art. 25). Payable within 14 days (Art. 53). DIFC uses DEWS, not this formula. Last checked 7 Dec 2026.
+- **Hijri date converter (Umm al-Qura):** converts both ways (Gregorian ↔ Hijri) in the browser, using the Umm al-Qura calendar built into the browser (Intl `islamic-umalqura`), the same basis as the Aladhan API and the prayer-times page; the tabular (Kuwaiti) algorithm is the fallback for old browsers. Verified against the Aladhan API for 30+ dates: 9 Dec 2026 = 29 Jumada al-Akhirah 1448, 1 Jan 2000 = 24 Ramadan 1420, 1 Ramadan 1448 = 8 Feb 2027, 1 Shawwal 1448 = 9 Mar 2027, 10 Dhul-Hijjah 1448 = 16 May 2027, 1 Muharram 1449 = 6 Jun 2027. The pure tabular algorithm differs from Umm al-Qura by one day on some dates, so it is NOT used as the primary method. The page states clearly that the official UAE date follows the moon sighting (Awqaf) and can differ by one day. Last checked 9 Dec 2026.
 
 Every tool page shows its source and last-checked date. Update `data/rates.json` each morning and the whole site picks up the new rates.
 
