@@ -45,7 +45,7 @@
 <tr><td>E-Plus 91</td><td class="num">3.09</td><td class="num">3.97</td><td class="num">−0.88 (−22.2%)</td><td class="num">232.52</td></tr>
 <tr><td>Diesel</td><td class="num">4.24</td><td class="num">4.75</td><td class="num">−0.51 (−10.7%)</td><td class="num">319.06</td></tr>
 </table></div>
-<p class="small muted">Prices include 5% VAT. Same price at every station in all seven emirates. PKR at SBP interbank reference Rs 75.24 per AED (7 Dec 2026) — remittance and exchange-company rates differ. Next update: January 2027 prices announced 31 Dec 2026, effective 1 Jan 2027.</p>
+<p class="small muted">Prices include 5% VAT. Same price at every station in all seven emirates. PKR at SBP interbank reference Rs 75.24 per AED (8 Dec 2026) — remittance and exchange-company rates differ. Next update: January 2027 prices announced 31 Dec 2026, effective 1 Jan 2027.</p>
 
 <label for="fuelType">Fuel type:</label>
 <select id="fuelType"><option value="98" selected>Super 98 — AED 3.28 / litre</option><option value="95">Special 95 — AED 3.16 / litre</option><option value="91">E-Plus 91 — AED 3.09 / litre</option><option value="diesel">Diesel — AED 4.24 / litre</option></select>
@@ -81,12 +81,12 @@
 <li><b>Pick your fuel.</b> The price per litre fills in automatically from the December 2026 committee rates (Super 98 AED 3.28, Special 95 AED 3.16, E-Plus 91 AED 3.09, Diesel AED 4.24). If a new month's rates are out, change the fuel first, then type the new price in the price box.</li>
 <li><b>Choose what you know.</b> "I know the litres" — type how many litres you want. "I know my budget in AED" — type how much money you have, and the calculator works out how many litres that buys: litres = budget ÷ price per litre.</li>
 <li><b>Fuel cost.</b> Cost = litres × price per litre. Example: 50 litres × AED 3.16 = AED 158.00.</li>
-<li><b>PKR result.</b> PKR = AED × 75.24 (SBP interbank reference rate, 7 Dec 2026). Exchange companies and remittance apps charge their own rate, so the PKR figure is a guide, not a payout promise.</li>
+<li><b>PKR result.</b> PKR = AED × 75.24 (SBP interbank reference rate, 8 Dec 2026). Exchange companies and remittance apps charge their own rate, so the PKR figure is a guide, not a payout promise.</li>
 <li><b>Cost per km.</b> If you enter your mileage (km per litre): cost per km = price per litre ÷ km per litre. Example: 3.16 ÷ 15 = AED 0.21 per km. Range on the fuel you entered = litres × km per litre.</li>
 <li><b>Monthly cost.</b> If you also enter the km you drive in a month: monthly litres = monthly km ÷ km per litre, and monthly cost = monthly litres × price per litre.</li>
 </ol>
 <h2>Worked Example — 50 Litres of Special 95</h2>
-<p>Fuel: Special 95 at AED 3.16 per litre (December 2026). Fuel cost = 50 × 3.16 = <b>AED 158.00</b>. In PKR (SBP interbank Rs 75.24 per AED, 7 Dec 2026): 158.00 × 75.24 = Rs 11,887.92, so about <b>Rs 11,888</b>. Cost per km at 15 km per litre: 3.16 ÷ 15 = <b>AED 0.21 per km</b>. Range on 50 litres: 50 × 15 = <b>750 km</b>. Budget check: AED 100 buys 100 ÷ 3.16 = <b>31.65 litres</b> of Special 95. Press "Try Example" above — the calculator shows exactly these numbers.</p>
+<p>Fuel: Special 95 at AED 3.16 per litre (December 2026). Fuel cost = 50 × 3.16 = <b>AED 158.00</b>. In PKR (SBP interbank Rs 75.24 per AED, 8 Dec 2026): 158.00 × 75.24 = Rs 11,887.92, so about <b>Rs 11,888</b>. Cost per km at 15 km per litre: 3.16 ÷ 15 = <b>AED 0.21 per km</b>. Range on 50 litres: 50 × 15 = <b>750 km</b>. Budget check: AED 100 buys 100 ÷ 3.16 = <b>31.65 litres</b> of Special 95. Press "Try Example" above — the calculator shows exactly these numbers.</p>
 <h2>What a Full Tank Costs in December 2026</h2>
 <div class="table-wrap"><table class="bill">
 <tr><th>Tank</th><th class="num">Super 98</th><th class="num">Special 95</th><th class="num">E-Plus 91</th><th class="num">Diesel</th></tr>
@@ -139,7 +139,7 @@
 <script>
 var FUEL_PRICES = { "98": 3.28, "95": 3.16, "91": 3.09, "diesel": 4.24 };
 var FUEL_NAMES = { "98": "Super 98", "95": "Special 95", "91": "E-Plus 91", "diesel": "Diesel" };
-var AED_PKR = 75.24, AED_PKR_LABEL = "SBP interbank reference, 7 Dec 2026";
+var AED_PKR = 75.24, AED_PKR_LABEL = "SBP interbank reference, 8 Dec 2026";
 function num(id){ var v=parseFloat(document.getElementById(id).value); return isNaN(v)||v<0?0:v; }
 function calcFuel(){
   var fuel = document.getElementById("fuelType").value;

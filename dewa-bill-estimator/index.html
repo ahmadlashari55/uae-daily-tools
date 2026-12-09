@@ -91,7 +91,7 @@
 <li><b>Housing type does not change the slabs.</b> There is no villa tariff and no flat tariff — slabs depend on consumption only. A villa usually just uses more units, so it lands in higher bands.</li>
 </ol>
 <h2>Worked Example — 3,500 kWh + 30 m³, Rent AED 60,000/year</h2>
-<p>Electricity: 2,000 × 0.23 = <b>AED 460.00</b>; 1,500 × 0.28 = <b>AED 420.00</b>; total <b>AED 880.00</b>. Water: 27 × 7.70 = <b>AED 207.90</b>; 3 × 8.80 = <b>AED 26.40</b>; total <b>AED 234.30</b>. Fuel surcharge: electricity 3,500 × 0.06 = <b>AED 210.00</b>; water 30 × 1.10 = <b>AED 33.00</b>; total <b>AED 243.00</b>. Meter charges: 5 + 5 = <b>AED 10.00</b>. Subtotal = 880.00 + 234.30 + 243.00 + 10.00 = <b>AED 1,367.30</b>. VAT 5% = 1,367.30 × 0.05 = <b>AED 68.37</b>. Sewerage: 30 × 4.40 = <b>AED 132.00</b>. Housing fee: 60,000 × 5% ÷ 12 = <b>AED 250.00</b>. Knowledge + Innovation Dirhams = <b>AED 20.00</b>. Total = 1,367.30 + 68.37 + 132.00 + 250.00 + 20.00 = <b>AED 1,837.67</b>. In PKR (SBP interbank Rs 75.24 per AED, 7 Dec 2026): <b>Rs 138,266</b>. Press "Try Example" above — the calculator shows exactly these numbers.</p>
+<p>Electricity: 2,000 × 0.23 = <b>AED 460.00</b>; 1,500 × 0.28 = <b>AED 420.00</b>; total <b>AED 880.00</b>. Water: 27 × 7.70 = <b>AED 207.90</b>; 3 × 8.80 = <b>AED 26.40</b>; total <b>AED 234.30</b>. Fuel surcharge: electricity 3,500 × 0.06 = <b>AED 210.00</b>; water 30 × 1.10 = <b>AED 33.00</b>; total <b>AED 243.00</b>. Meter charges: 5 + 5 = <b>AED 10.00</b>. Subtotal = 880.00 + 234.30 + 243.00 + 10.00 = <b>AED 1,367.30</b>. VAT 5% = 1,367.30 × 0.05 = <b>AED 68.37</b>. Sewerage: 30 × 4.40 = <b>AED 132.00</b>. Housing fee: 60,000 × 5% ÷ 12 = <b>AED 250.00</b>. Knowledge + Innovation Dirhams = <b>AED 20.00</b>. Total = 1,367.30 + 68.37 + 132.00 + 250.00 + 20.00 = <b>AED 1,837.67</b>. In PKR (SBP interbank Rs 75.24 per AED, 8 Dec 2026): <b>Rs 138,266</b>. Press "Try Example" above — the calculator shows exactly these numbers.</p>
 <h2>What This Page Does NOT Cover</h2>
 <ul>
 <li><b>Gas</b> — DEWA does not supply gas; gas is billed separately by your gas provider.</li>
@@ -143,7 +143,7 @@ var DEWA = {
   sewerFilsPerM3: 440,
   vatPct: 5
 };
-var AED_PKR = 75.24, AED_PKR_LABEL = "SBP interbank reference, 7 Dec 2026";
+var AED_PKR = 75.24, AED_PKR_LABEL = "SBP interbank reference, 8 Dec 2026";
 function num(id){ var v=parseFloat(document.getElementById(id).value); return isNaN(v)||v<0?0:v; }
 function aed(fils){ return fils/100; }
 /* Progressive slab charge, in fils. bands: [{up, fils}] with up in the same unit. */
