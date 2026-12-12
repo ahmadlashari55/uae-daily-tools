@@ -102,6 +102,51 @@
       valueHead + "</th><th class='num'>Change</th></tr>" + rows + "</table></div>";
   };
 
+
+  /* Render trend stats + SVG line chart from history entries [{label, value}].
+     Shows at most the last 14 recorded entries. Pure inline SVG, no libraries. */
+  window.udtRenderTrend = function (elId, entries, unit) {
+    var el = document.getElementById(elId);
+    if (!el || !entries || entries.length < 2) return;
+    var data = entries.slice(-14);
+    var n = data.length;
+    var vals = data.map(function (e) { return e.value; });
+    var labels = data.map(function (e) { return e.label; });
+    function shortLabel(s) { return String(s).replace(/ \d{4}$/, ""); }
+    var hi = Math.max.apply(null, vals), lo = Math.min.apply(null, vals);
+    var hiI = vals.indexOf(hi), loI = vals.indexOf(lo);
+    var avg = vals.reduce(function (a, b) { return a + b; }, 0) / n;
+    var W = 640, H = 210, padL = 58, padR = 16, padT = 18, padB = 32;
+    var plotW = W - padL - padR, plotH = H - padT - padB;
+    var padY = Math.max((hi - lo) * 0.25, hi * 0.0015, 0.05);
+    var y0 = lo - padY, y1 = hi + padY;
+    function X(i) { return padL + plotW * i / (n - 1); }
+    function Y(v) { return padT + plotH * (1 - (v - y0) / (y1 - y0)); }
+    var pts = vals.map(function (v, i) { return X(i).toFixed(1) + "," + Y(v).toFixed(1); }).join(" ");
+    var grid = "";
+    [y0 + (y1 - y0) * 0.12, (y0 + y1) / 2, y1 - (y1 - y0) * 0.12].forEach(function (gv) {
+      var gy = Y(gv);
+      grid += "<line x1='" + padL + "' y1='" + gy.toFixed(1) + "' x2='" + (padL + plotW) + "' y2='" + gy.toFixed(1) + "' stroke='#E5E7EB' stroke-width='1'/>" +
+        "<text x='" + (padL - 6) + "' y='" + (gy + 4).toFixed(1) + "' text-anchor='end' font-size='11' fill='#6b7280'>" + fmt(gv) + "</text>";
+    });
+    var dots = vals.map(function (v, i) {
+      return "<circle cx='" + X(i).toFixed(1) + "' cy='" + Y(v).toFixed(1) + "' r='3.5' fill='#0F766E' stroke='#fff' stroke-width='1.5'/>";
+    }).join("");
+    var svg = "<svg class='trend-chart' viewBox='0 0 " + W + " " + H + "' role='img' aria-label='Rate trend chart, " + shortLabel(labels[0]) + " to " + shortLabel(labels[n - 1]) + "'>" +
+      grid +
+      "<polygon points='" + X(0).toFixed(1) + "," + (padT + plotH).toFixed(1) + " " + pts + " " + X(n - 1).toFixed(1) + "," + (padT + plotH).toFixed(1) + "' fill='rgba(15,118,110,0.08)'/>" +
+      "<polyline points='" + pts + "' fill='none' stroke='#0F766E' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'/>" + dots +
+      "<text x='" + X(n - 1).toFixed(1) + "' y='" + (Y(vals[n - 1]) - 10).toFixed(1) + "' text-anchor='end' font-size='12' font-weight='700' fill='#0F766E'>" + fmt(vals[n - 1]) + "</text>" +
+      "<text x='" + X(0).toFixed(1) + "' y='" + (H - 8) + "' text-anchor='start' font-size='11' fill='#6b7280'>" + shortLabel(labels[0]) + "</text>" +
+      "<text x='" + X(n - 1).toFixed(1) + "' y='" + (H - 8) + "' text-anchor='end' font-size='11' fill='#6b7280'>" + shortLabel(labels[n - 1]) + "</text></svg>";
+    var stats = "<div class='trend-stats'>" +
+      "<div class='trend-stat'><div class='ts-label'>Highest</div><div class='ts-value'>" + fmt(hi) + "</div><div class='ts-sub'>" + unit + " · " + shortLabel(labels[hiI]) + "</div></div>" +
+      "<div class='trend-stat'><div class='ts-label'>Lowest</div><div class='ts-value'>" + fmt(lo) + "</div><div class='ts-sub'>" + unit + " · " + shortLabel(labels[loI]) + "</div></div>" +
+      "<div class='trend-stat'><div class='ts-label'>Average</div><div class='ts-value'>" + fmt(avg) + "</div><div class='ts-sub'>" + unit + " · " + n + " recorded days</div></div>" +
+      "<div class='trend-stat'><div class='ts-label'>Change</div><div class='ts-value'>" + changeHtml(vals[n - 1], vals[0]) + "</div><div class='ts-sub'>" + shortLabel(labels[0]) + " → " + shortLabel(labels[n - 1]) + "</div></div></div>";
+    el.innerHTML = stats + svg;
+  };
+
   /* ---- Copy result ---- */
   window.udtCopy = function (resultId, btn) {
     var el = document.getElementById(resultId);
