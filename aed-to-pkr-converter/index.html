@@ -60,6 +60,27 @@
 </table></div>
 <p class="small muted">SBP and NBP publish on business days only. The latest SBP sheet is 11 Dec 2026 (Rs 75.23); SBP publishes on business days only, so the next sheet is expected on Monday, 14 Dec 2026.</p>
 
+<h2 style="font-size:18px">AED to PKR Conversion Table</h2>
+<p class="small muted">At the SBP interbank rate (<span id="convRateLabel">Rs 75.23 per AED, 11 Dec 2026</span>). The table updates automatically when the rate changes.</p>
+<div class="table-wrap"><table class="bill" id="convTable">
+<tr><th>Amount (AED)</th><th class="num">Pakistani rupees (PKR)</th></tr>
+<tr><td>1 AED</td><td class="num">Rs 75</td></tr>
+<tr><td>5 AED</td><td class="num">Rs 376</td></tr>
+<tr><td>10 AED</td><td class="num">Rs 752</td></tr>
+<tr><td>20 AED</td><td class="num">Rs 1,505</td></tr>
+<tr><td>50 AED</td><td class="num">Rs 3,762</td></tr>
+<tr><td>100 AED</td><td class="num">Rs 7,523</td></tr>
+<tr><td>200 AED</td><td class="num">Rs 15,046</td></tr>
+<tr><td>500 AED</td><td class="num">Rs 37,615</td></tr>
+<tr><td>1,000 AED</td><td class="num">Rs 75,230</td></tr>
+<tr><td>2,000 AED</td><td class="num">Rs 150,460</td></tr>
+<tr><td>5,000 AED</td><td class="num">Rs 376,150</td></tr>
+<tr><td>10,000 AED</td><td class="num">Rs 752,300</td></tr>
+<tr><td>19,000 AED</td><td class="num">Rs 1,429,370</td></tr>
+<tr><td>50,000 AED</td><td class="num">Rs 3,761,500</td></tr>
+<tr><td>100,000 AED</td><td class="num">Rs 7,523,000</td></tr>
+</table></div>
+<p class="small">Looking for another amount, like 145 or 874 AED? Type it in the converter above — it converts any amount instantly.</p>
 <p class="small" style="margin-top:14px"><b>Convert a fixed amount:</b></p>
 <div class="amount-links"><a href="100-aed-to-pkr/">100 AED to PKR</a><a href="500-aed-to-pkr/">500 AED to PKR</a><a href="1000-aed-to-pkr/">1,000 AED to PKR</a><a href="5000-aed-to-pkr/">5,000 AED to PKR</a></div>
 
@@ -196,7 +217,18 @@ function tryExample(){
   el.addEventListener("input", calcConvert);
   el.addEventListener("change", calcConvert);
 });
+function renderConvTable(rate){
+  var amounts = [1,5,10,20,50,100,200,500,1000,2000,5000,10000,19000,50000,100000];
+  var tbl = document.getElementById("convTable");
+  if (!tbl) return;
+  var rows = "<tr><th>Amount (AED)</th><th class='num'>Pakistani rupees (PKR)</th></tr>";
+  amounts.forEach(function(amt){
+    rows += "<tr><td>" + udtFmt0(amt) + " AED</td><td class='num'>Rs " + udtFmt0(amt * rate) + "</td></tr>";
+  });
+  tbl.innerHTML = rows;
+}
 calcConvert();
+renderConvTable(RATES.interbank);
 udtLoadRates(function(r){
   if (r) {
     RATES.interbank = r.aed_to_pkr.default_rate;
@@ -205,6 +237,9 @@ udtLoadRates(function(r){
     if (r.aed_to_pkr.remittance_mid) RATES.remittance = r.aed_to_pkr.remittance_mid;
     document.getElementById("rate").value = rateDisplay(RATES.interbank);
     RATE_LABEL = "SBP interbank reference, " + (r.aed_to_pkr.interbank_date_label || r.aed_to_pkr.interbank_date);
+    renderConvTable(RATES.interbank);
+    var crl = document.getElementById("convRateLabel");
+    if (crl) crl.textContent = "Rs " + rateDisplay(RATES.interbank) + " per AED, " + (r.aed_to_pkr.interbank_date_label || r.aed_to_pkr.interbank_date);
     if (r.history && r.history.aed_to_pkr) {
       udtRenderHistory("aedHistory", r.history.aed_to_pkr.map(function(e){ return { label: e.label, value: e.rate }; }), "1 AED = PKR", "Date (SBP sheet)");
       udtRenderTrend("aedTrend", r.history.aed_to_pkr.map(function(e){ return { label: e.label, value: e.rate }; }), "PKR");

@@ -97,6 +97,10 @@
       "visit_multiple_30d": 315,
       "visit_multiple_60d": 525
     },
+    "green": {
+      "icp": {"application": 100, "issuance_per_year": 100, "smart": 100, "entry_visa": 300},
+      "gdrfa": {"permit_base": 200, "per_year_over_2": 100, "knowledge": 10, "innovation": 10, "delivery": 20, "inside_country": 500, "entry_permit": 210}
+    },
     "emirates_id_per_year": 100,
     "emirates_id_smart_fee": 100,
     "emirates_id_urgent_extra": 150,
