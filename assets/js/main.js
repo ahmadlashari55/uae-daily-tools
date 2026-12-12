@@ -35,16 +35,16 @@
   /* ---- Shared rates: data/rates.json (single source of truth) ---- */
   var ratesCache = null;
   function ratesPath() {
-    // Tool pages live one folder deep; homepage and info pages are at root.
+    // Resolve data/rates.json relative to the site root by counting folder
+    // depth: 0 = homepage/info pages, 1 = tool pages, 2 = amount pages
+    // (e.g. /aed-to-pkr-converter/1000-aed-to-pkr/).
     var p = window.location.pathname;
-    return p.indexOf("/gold-rate/") > -1 || p.indexOf("/prayer-times-dubai/") > -1 ||
-      p.indexOf("/uae-gratuity-calculator/") > -1 || p.indexOf("/uae-visa-fee-calculator/") > -1 ||
-      p.indexOf("/aed-to-pkr-converter/") > -1 || p.indexOf("/dewa-bill-estimator/") > -1 ||
-      p.indexOf("/uae-vat-calculator/") > -1 || p.indexOf("/uae-fuel-price-calculator/") > -1 ||
-      p.indexOf("/salik-toll-calculator/") > -1 || p.indexOf("/zakat-calculator/") > -1 ||
-      p.indexOf("/overstay-fine-calculator/") > -1 || p.indexOf("/leave-salary-calculator/") > -1 ||
-      p.indexOf("/overtime-calculator/") > -1 || p.indexOf("/final-settlement-calculator/") > -1
-      ? "../data/rates.json" : "data/rates.json";
+    var marker = "/uae-daily-tools/";
+    var i = p.indexOf(marker);
+    var rel = i > -1 ? p.slice(i + marker.length) : p.replace(/^\//, "");
+    var depth = rel.split("/").filter(function (s) { return s && s.indexOf(".") === -1; }).length;
+    var prefix = depth === 0 ? "" : depth === 1 ? "../" : "../../";
+    return prefix + "data/rates.json";
   }
   function loadRates(cb) {
     if (ratesCache) { cb(ratesCache); return; }
@@ -67,9 +67,40 @@
       if (key === "gold-18k") el.textContent = "AED " + fmt(r.gold.aed_per_gram["18K"]);
       if (key === "aed-pkr") el.textContent = "Rs " + fmt(r.aed_to_pkr.default_rate);
       if (key === "gold-updated") el.textContent = r.gold.updated_label;
-      if (key === "aed-pkr-date") el.textContent = r.aed_to_pkr.interbank_date;
+      if (key === "aed-pkr-date") el.textContent = r.aed_to_pkr.interbank_date_label || r.aed_to_pkr.interbank_date;
     });
   });
+
+  /* ---- Day-change indicator + rate history tables (from rates.json history) ---- */
+  function changeHtml(cur, prev, dec) {
+    if (prev === undefined || prev === null || isNaN(prev)) return "—";
+    var d = cur - prev;
+    if (Math.abs(d) < 0.0001) return "<span class='chg-flat'>— 0.00 (0.00%)</span>";
+    var pct = (d / prev * 100);
+    var sign = d > 0 ? "+" : "−";
+    var arrow = d > 0 ? "▲" : "▼";
+    var cls = d > 0 ? "chg-up" : "chg-down";
+    return "<span class='" + cls + "'>" + arrow + " " + sign + fmt(Math.abs(d), dec === undefined ? 2 : dec) +
+      " (" + sign + fmt(Math.abs(pct)) + "%)</span>";
+  }
+  window.udtChangeHtml = changeHtml;
+
+  /* Render a "last 7 days" history table into elId from history entries
+     [{label, value}], newest last in the array; shown newest first. */
+  window.udtRenderHistory = function (elId, entries, valueHead, dateHead) {
+    var el = document.getElementById(elId);
+    if (!el || !entries || !entries.length) return;
+    var rows = "";
+    var start = Math.max(0, entries.length - 7);
+    for (var i = entries.length - 1; i >= start; i--) {
+      var e = entries[i];
+      var prev = i > 0 ? entries[i - 1].value : null;
+      rows += "<tr><td>" + e.label + "</td><td class='num'>" + fmt(e.value) +
+        "</td><td class='num'>" + changeHtml(e.value, prev) + "</td></tr>";
+    }
+    el.innerHTML = "<div class='table-wrap'><table class='bill'><tr><th>" + (dateHead || "Date") + "</th><th class='num'>" +
+      valueHead + "</th><th class='num'>Change</th></tr>" + rows + "</table></div>";
+  };
 
   /* ---- Copy result ---- */
   window.udtCopy = function (resultId, btn) {

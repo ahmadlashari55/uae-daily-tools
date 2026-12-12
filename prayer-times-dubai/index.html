@@ -32,11 +32,7 @@
 <h1>Prayer Times Dubai 2026: Fajr, Dhuhr, Asr, Maghrib, Isha Today</h1>
 <p class="sub">Today's prayer timings in Dubai — from Fajr to Isha, with the Hijri date and a next-prayer countdown.</p>
 <p class="trust-stamp">Source: <a href="https://aladhan.com/prayer-times" target="_blank" rel="noopener">Aladhan Prayer Times API</a> (method 4) · Last checked: 12 Dec 2026 · Calculation version 1.0</p>
-<div class="answer-box">
-<p><b>Short answer:</b> Today, 12 Dec 2026, in Dubai, Fajr is <b>05:31</b>, Dhuhr <b>12:12</b>, Asr <b>15:11</b>, Maghrib <b>17:30</b> and Isha <b>19:00</b>.</p>
-<p><b>Example:</b> If you want to reach the mosque before Maghrib, leave 10–15 minutes before 17:30 — sunset is also at 17:30.</p>
-</div>
-
+<div class="calc-card">
 <label for="city">City:</label>
 <select id="city"><option value="Dubai" selected>Dubai</option><option value="Abu Dhabi">Abu Dhabi</option><option value="Sharjah">Sharjah</option></select>
 <div class="next-banner" id="nextPrayer">Next prayer loading…</div>
@@ -52,6 +48,13 @@
 <p class="small muted" id="sourceLine">Fallback times for Dubai, 12 Dec 2026 — live times loading from Aladhan API…</p>
 <div class="row"><button class="btn btn-outline" onclick="udtCopy('prayerGrid')">📋 Copy Timings</button><button class="btn btn-outline" onclick="udtShareWhatsApp('prayerGrid')">💬 WhatsApp Share</button><button class="btn btn-outline" onclick="udtPrint()">🖨️ Print</button></div>
 <p class="small muted">Timings are fetched from the free Aladhan API — this needs an internet connection. If the API is unavailable, the fallback timings for 12 Dec 2026 are shown. Last checked 12 Dec 2026.</p>
+</div>
+<div class="answer-box">
+<p><b>Short answer:</b> Today, 12 Dec 2026, in Dubai, Fajr is <b>05:31</b>, Dhuhr <b>12:12</b>, Asr <b>15:11</b>, Maghrib <b>17:30</b> and Isha <b>19:00</b>.</p>
+<p><b>Example:</b> If you want to reach the mosque before Maghrib, leave 10–15 minutes before 17:30 — sunset is also at 17:30.</p>
+</div>
+
+
 </section>
 
 <section class="guide">
@@ -92,13 +95,13 @@
 <p class="small muted">Timings are for guidance. For exact prayer times, follow your local mosque. Last checked 12 Dec 2026.</p>
 </section>
 
+<div class="tools-list"><a href="../gold-rate/">🪙 Dubai Gold Rate Today →</a><a href="../uae-gratuity-calculator/">💼 UAE Gratuity Calculator →</a><a href="../index.html">🏠 All Tools →</a></div>
+
 <div class="feedback" data-feedback="prayer-times-dubai">
 <p>Was this helpful?</p>
 <div class="fb-btns"><button class="btn btn-small" data-vote="yes">👍 Yes</button><button class="btn btn-small btn-outline" data-vote="no">👎 No</button></div>
 <p class="fb-thanks small" style="display:none"></p>
 </div>
-
-<div class="tools-list"><a href="../gold-rate/">🪙 Dubai Gold Rate Today →</a><a href="../uae-gratuity-calculator/">💼 UAE Gratuity Calculator →</a><a href="../index.html">🏠 All Tools →</a></div>
 </main>
 <footer><div class="inner"><div><h3>UAE Daily Tools</h3><p>Free daily tools for UAE expats.</p></div><div><h3>Tools</h3><p><a href="../gold-rate/">Dubai Gold Rate</a><br><a href="./">Prayer Times Dubai</a><br><a href="../uae-gratuity-calculator/">Gratuity Calculator</a></p></div><div><h3>About</h3><p>Made by Muhammad Ahmad Raza, Rahim Yar Khan, Pakistan.<br>Timings via Aladhan API. Last checked 12 Dec 2026.</p></div><div><h3>More</h3><p><a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../privacy-policy.html">Privacy Policy</a> · <a href="../terms-disclaimer.html">Terms &amp; Disclaimer</a><br>© <span id="year">2026</span> UAE Daily Tools</p></div></div></footer>
 <script src="../assets/js/main.js"></script>
@@ -171,6 +174,7 @@ function loadCity(city) {
     });
 }
 document.getElementById("city").addEventListener("change", function (e) { loadCity(e.target.value); });
+renderTimes(FALLBACK.times, "Fallback times for Dubai, 12 Dec 2026 — live times loading from Aladhan API…");
 udtLoadRates(function (r) {
   if (r && r.prayer_fallback) {
     FALLBACK.times = r.prayer_fallback.times;

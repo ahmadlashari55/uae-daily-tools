@@ -32,11 +32,7 @@
 <h1>UAE Overstay Fine Calculator 2026: AED 50/Day + Grace Period</h1>
 <p class="sub">Work out your UAE visa overstay fine — from your visa type, grace period and dates — in AED and PKR.</p>
 <p class="trust-stamp">Source: <a href="https://u.ae/en/information-and-services/visa-and-emirates-id" target="_blank" rel="noopener">ICP and GDRFA Dubai, via u.ae</a> · Last checked: 7 Dec 2026 · Calculation version 1.0</p>
-<div class="answer-box">
-<p><b>Short answer:</b> The overstay fine is a flat <b>AED 50 per day</b> for every visa type. Visit and tourist visas have <b>no grace period</b> — the fine starts the day after your permitted stay ends. Residence permits get a grace period first (<b>30 to 180 days</b>, by category).</p>
-<p><b>Example:</b> Visit visa, permitted stay ends 1 Dec 2026, leaving 15 Dec 2026 → 14 days × AED 50 = <b>AED 700</b> (about <b>Rs 52,661</b>).</p>
-</div>
-
+<div class="calc-card">
 <label for="visaType">Visa type:</label>
 <select id="visaType">
 <option value="visit" selected>Visit / tourist visa — no grace period</option>
@@ -53,12 +49,18 @@
 <label for="departDate">Departure date (or today, if you are still here):</label>
 <input type="date" id="departDate" value="2026-12-15">
 <div class="row"><button class="btn" onclick="calcOverstay()">Calculate Fine →</button><button class="btn btn-outline" onclick="tryExample()">Try Example</button></div>
-<div class="result" id="overResult">Press Calculate — your result will appear here.</div>
+<div class="result" id="overResult"><span class="big-num">AED 700</span><div class="sub-result">≈ Rs 52,661 <span class="small muted">(at Rs 75.23 per AED — SBP interbank reference, 11 Dec 2026)</span></div><table class="bill"><tbody><tr><th>Breakdown</th><th class="num">Value</th></tr><tr><td>Visa type</td><td class="num">Visit / tourist visa — no grace period</td></tr><tr><td>Last permitted day</td><td class="num">1 Dec 2026</td></tr><tr><td>Grace period</td><td class="num">0 days (ends 1 Dec 2026)</td></tr><tr><td>Days past grace period</td><td class="num">14 days</td></tr><tr><td>Fine per day</td><td class="num">AED 50</td></tr><tr class="total-row"><td>Your overstay fine (14 × AED 50)</td><td class="num">AED 700</td></tr><tr><td>In PKR (Rs 75.23 / AED)</td><td class="num">Rs 52,661</td></tr></tbody></table><p style="margin-top:10px">The fine keeps running at AED 50 a day until you leave, extend or change status.</p><p class="small muted">Estimate only — the amount on your ICP or GDRFA file is the amount you must pay. Check and pay through GDRFA Dubai (Dubai visas) or ICP Smart Services (other emirates).</p></div>
 <div class="row"><button class="btn btn-outline" onclick="udtCopy('overResult')">📋 Copy Result</button><button class="btn btn-outline" onclick="udtShareWhatsApp('overResult')">💬 WhatsApp Share</button><button class="btn btn-outline" onclick="udtPrint()">🖨️ Print</button></div>
 <p class="small muted">100% in your browser · No sign-up · No upload · Estimate only — the amount on your ICP or GDRFA file is the amount you must pay. Last checked 7 Dec 2026.</p>
+</div>
+<div class="answer-box">
+<p><b>Short answer:</b> The overstay fine is a flat <b>AED 50 per day</b> for every visa type. Visit and tourist visas have <b>no grace period</b> — the fine starts the day after your permitted stay ends. Residence permits get a grace period first (<b>30 to 180 days</b>, by category).</p>
+<p><b>Example:</b> Visit visa, permitted stay ends 1 Dec 2026, leaving 15 Dec 2026 → 14 days × AED 50 = <b>AED 700</b> (about <b>Rs 52,661</b>).</p>
+</div>
+
+
 </section>
 
-<div class="ad-slot">Ad space — ads will appear here only after the site has traffic (AdSense, applied later).</div>
 
 <section class="guide">
 <h2>How the UAE Overstay Fine Works</h2>
@@ -106,13 +108,13 @@
 <p class="small muted">Estimate only, not legal advice. If your fine is disputed, check your ICP or GDRFA file first. Last checked 7 Dec 2026.</p>
 </section>
 
+<div class="tools-list"><a href="../uae-visa-fee-calculator/">🛂 UAE Visa Fee Calculator →</a><a href="../uae-gratuity-calculator/">💼 Gratuity Calculator →</a><a href="../index.html">🏠 All Tools →</a></div>
+
 <div class="feedback" data-feedback="overstay">
 <p>Was this helpful?</p>
 <div class="fb-btns"><button class="btn btn-small" data-vote="yes">👍 Yes</button><button class="btn btn-small btn-outline" data-vote="no">👎 No</button></div>
 <p class="fb-thanks small" style="display:none"></p>
 </div>
-
-<div class="tools-list"><a href="../uae-visa-fee-calculator/">🛂 UAE Visa Fee Calculator →</a><a href="../uae-gratuity-calculator/">💼 Gratuity Calculator →</a><a href="../index.html">🏠 All Tools →</a></div>
 </main>
 <footer><div class="inner"><div><h3>UAE Daily Tools</h3><p>Free daily tools for UAE expats.</p></div><div><h3>Tools</h3><p><a href="../gold-rate/">Dubai Gold Rate</a><br><a href="../prayer-times-dubai/">Prayer Times Dubai</a><br><a href="./">Overstay Fine Calculator</a></p></div><div><h3>About</h3><p>Made by Muhammad Ahmad Raza, Rahim Yar Khan, Pakistan.<br>All processing happens in your browser. Estimate only, not legal advice. Last checked 7 Dec 2026.</p></div><div><h3>More</h3><p><a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../privacy-policy.html">Privacy Policy</a> · <a href="../terms-disclaimer.html">Terms &amp; Disclaimer</a><br>© <span id="year">2026</span> UAE Daily Tools</p></div></div></footer>
 <script src="../assets/js/main.js"></script>
@@ -195,6 +197,7 @@ document.getElementById("visaType").addEventListener("change", function(){
   el.addEventListener("input", calcOverstay);
   el.addEventListener("change", calcOverstay);
 });
+calcOverstay();
 udtLoadRates(function(r){
   if (r) {
     AED_PKR = r.aed_to_pkr.default_rate;

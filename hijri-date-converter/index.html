@@ -32,10 +32,7 @@
 <h1>Hijri Date Converter 2026: Gregorian to Hijri &amp; Hijri to Gregorian</h1>
 <p class="sub">Convert any date between the Gregorian and Hijri calendars — both ways, in your browser. Today in Dubai is 3 Rajab 1448 AH.</p>
 <p class="trust-stamp">Source: <a href="https://aladhan.com/" target="_blank" rel="noopener">Aladhan API (Umm al-Qura calendar)</a> · Last checked: 12 Dec 2026 · Calculation version 1.0</p>
-<div class="answer-box">
-<p><b>Short answer:</b> Today, Saturday 12 December 2026, is <b>3 Rajab 1448 AH</b>. This is the calculated Umm al-Qura date — the official UAE date follows the moon sighting and can differ by one day.</p>
-<p><b>Example:</b> 12 December 2026 = <b>3 Rajab 1448 AH</b>. The other way, 1 Ramadan 1448 = <b>Monday, 8 February 2027</b>.</p>
-</div>
+<div class="calc-card">
 <p id="todayBox"><b>Today in Dubai:</b> Saturday, 12 December 2026 = <b>3 Rajab 1448 AH</b> <span class="small muted">(calculated, Umm al-Qura — the official UAE date follows the moon sighting and can differ by one day)</span></p>
 
 <label for="direction">Conversion direction:</label>
@@ -43,7 +40,7 @@
 
 <div id="gregInputs">
 <label for="gDay">Day:</label>
-<input type="number" id="gDay" value="9" min="1" max="31" step="1">
+<input type="number" id="gDay" value="12" min="1" max="31" step="1">
 <label for="gMonth">Month:</label>
 <select id="gMonth"><option value="1">January</option><option value="2">February</option><option value="3">March</option><option value="4">April</option><option value="5">May</option><option value="6">June</option><option value="7">July</option><option value="8">August</option><option value="9">September</option><option value="10">October</option><option value="11">November</option><option value="12" selected>December</option></select>
 <label for="gYear">Year:</label>
@@ -52,17 +49,23 @@
 
 <div id="hijriInputs" style="display:none">
 <label for="hDay">Day:</label>
-<input type="number" id="hDay" value="29" min="1" max="30" step="1">
+<input type="number" id="hDay" value="3" min="1" max="30" step="1">
 <label for="hMonth">Month:</label>
-<select id="hMonth"><option value="1">Muharram</option><option value="2">Safar</option><option value="3">Rabi al-Awwal</option><option value="4">Rabi al-Thani</option><option value="5">Jumada al-Ula</option><option value="6" selected>Jumada al-Akhirah</option><option value="7">Rajab</option><option value="8">Sha'ban</option><option value="9">Ramadan</option><option value="10">Shawwal</option><option value="11">Dhul-Qi'dah</option><option value="12">Dhul-Hijjah</option></select>
+<select id="hMonth"><option value="1">Muharram</option><option value="2">Safar</option><option value="3">Rabi al-Awwal</option><option value="4">Rabi al-Thani</option><option value="5">Jumada al-Ula</option><option value="6">Jumada al-Akhirah</option><option value="7" selected>Rajab</option><option value="8">Sha'ban</option><option value="9">Ramadan</option><option value="10">Shawwal</option><option value="11">Dhul-Qi'dah</option><option value="12">Dhul-Hijjah</option></select>
 <label for="hYear">Year (AH):</label>
 <input type="number" id="hYear" value="1448" min="1310" max="1520" step="1">
 </div>
 
 <div class="row"><button class="btn" onclick="calcHijri()">Convert Date →</button><button class="btn btn-outline" onclick="tryExample()">Try Example</button><button class="btn btn-outline" onclick="swapDirection()">⇄ Swap Direction</button></div>
-<div class="result" id="hijriResult">Press Convert — your result will appear here.</div>
+<div class="result" id="hijriResult"><span class="big-num">3 Rajab 1448 AH</span><div class="sub-result">Saturday, 12 December 2026 → 3 Rajab 1448 AH</div><table class="bill"><tbody><tr><th>Detail</th><th class="num">Value</th></tr><tr><td>Gregorian date</td><td class="num">Saturday, 12 December 2026</td></tr><tr><td>Hijri date</td><td class="num">3 Rajab 1448 AH</td></tr><tr><td>Hijri month</td><td class="num">Rajab (month 7 of 12)</td></tr><tr><td>Days in this Hijri month</td><td class="num">30 days</td></tr></tbody></table><p class="small muted">Calculated date (Umm al-Qura calendar). The official UAE Hijri date follows the moon sighting and can differ by one day.</p></div>
 <div class="row"><button class="btn btn-outline" onclick="udtCopy('hijriResult')">📋 Copy Result</button><button class="btn btn-outline" onclick="udtShareWhatsApp('hijriResult')">💬 WhatsApp Share</button><button class="btn btn-outline" onclick="udtPrint()">🖨️ Print</button></div>
 <p class="small muted">100% in your browser · No sign-up · No upload · Calculated date (Umm al-Qura) — the official UAE date follows the moon sighting and can differ by one day. Last checked 12 Dec 2026.</p>
+</div>
+<div class="answer-box">
+<p><b>Short answer:</b> Today, Saturday 12 December 2026, is <b>3 Rajab 1448 AH</b>. This is the calculated Umm al-Qura date — the official UAE date follows the moon sighting and can differ by one day.</p>
+<p><b>Example:</b> 12 December 2026 = <b>3 Rajab 1448 AH</b>. The other way, 1 Ramadan 1448 = <b>Monday, 8 February 2027</b>.</p>
+</div>
+
 
 <div class="notice"><p><b>Important:</b> this is the <b>calculated</b> Hijri date (Umm al-Qura calendar). The official UAE Hijri date follows the actual moon sighting announced by the UAE General Authority of Islamic Affairs (Awqaf), and it can differ from the calculated date by one day — especially at the start of Ramadan, Shawwal and Dhul-Hijjah.</p></div>
 
@@ -95,7 +98,6 @@
 <p class="small muted">Calculated dates (Umm al-Qura). The UAE announces the official dates after the moon sighting.</p>
 </section>
 
-<div class="ad-slot">Ad space — ads will appear here only after the site has traffic (AdSense, applied later).</div>
 
 <section class="guide">
 <h2>How the Hijri Calendar Works</h2>
@@ -146,13 +148,13 @@
 <p class="small muted">Calculated date only, not the official sighted date. For official UAE Hijri dates, check Awqaf or u.ae. Last checked 12 Dec 2026.</p>
 </section>
 
+<div class="tools-list"><a href="../prayer-times-dubai/">🕌 Prayer Times Dubai →</a><a href="../zakat-calculator/">🤲 Zakat Calculator →</a><a href="../index.html">🏠 All Tools →</a></div>
+
 <div class="feedback" data-feedback="hijri-converter">
 <p>Was this helpful?</p>
 <div class="fb-btns"><button class="btn btn-small" data-vote="yes">👍 Yes</button><button class="btn btn-small btn-outline" data-vote="no">👎 No</button></div>
 <p class="fb-thanks small" style="display:none"></p>
 </div>
-
-<div class="tools-list"><a href="../prayer-times-dubai/">🕌 Prayer Times Dubai →</a><a href="../zakat-calculator/">🤲 Zakat Calculator →</a><a href="../index.html">🏠 All Tools →</a></div>
 </main>
 <footer><div class="inner"><div><h3>UAE Daily Tools</h3><p>Free daily tools for UAE expats.</p></div><div><h3>Tools</h3><p><a href="../gold-rate/">Dubai Gold Rate</a><br><a href="../prayer-times-dubai/">Prayer Times Dubai</a><br><a href="../uae-gratuity-calculator/">Gratuity Calculator</a></p></div><div><h3>About</h3><p>Made by Muhammad Ahmad Raza, Rahim Yar Khan, Pakistan.<br>All processing happens in your browser. Calculated date only. Last checked 12 Dec 2026.</p></div><div><h3>More</h3><p><a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../privacy-policy.html">Privacy Policy</a> · <a href="../terms-disclaimer.html">Terms &amp; Disclaimer</a><br>© <span id="year">2026</span> UAE Daily Tools</p></div></div></footer>
 <script src="../assets/js/main.js"></script>

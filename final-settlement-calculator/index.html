@@ -32,11 +32,7 @@
 <h1>UAE Final Settlement Calculator 2026: Gratuity + Leave + Notice in AED + PKR</h1>
 <p class="sub">Work out your full final settlement — unpaid salary, gratuity, unused leave, notice pay, ticket and deductions — in AED and PKR.</p>
 <p class="trust-stamp">Source: <a href="https://u.ae/en/information-and-services/jobs/employment-in-the-private-sector/end-of-service-benefits" target="_blank" rel="noopener">Federal Decree-Law No. 33 of 2021, Articles 13, 25, 29, 43, 51, 53 (u.ae / MOHRE)</a> · Last checked: 7 Dec 2026 · Calculation version 1.0</p>
-<div class="answer-box">
-<p><b>Short answer:</b> Your full final settlement in the UAE = unpaid salary (full wage) + gratuity (Article 51) + unused leave (basic salary) + notice pay (full wage) + return ticket − lawful deductions only. Your employer must pay everything within <b>14 days</b> of the contract ending (Article 53).</p>
-<p><b>Example:</b> Basic AED 10,000, full wage AED 15,000, 6.5 years of service, 10 unpaid days, 12 unused leave days, 30 notice days not served, ticket AED 1,200, deductions AED 1,000 → <b>AED 74,213.70</b> (about <b>Rs 5,583,097</b>).</p>
-</div>
-
+<div class="calc-card">
 <label for="basic">Last monthly basic salary (AED):</label>
 <input type="number" id="basic" value="10000" min="0" step="any">
 <label for="fullWage">Last monthly full wage (AED): <span class="hint">Basic salary plus all regular allowances — used for unpaid salary and notice pay.</span></label>
@@ -58,12 +54,18 @@
 <label for="deductions">Lawful deductions (AED): <span class="hint">Loans, overpayments, approved fines, court debts — only what Article 25 allows.</span></label>
 <input type="number" id="deductions" value="1000" min="0" step="any">
 <div class="row"><button class="btn" onclick="calcSettlement()">Calculate Settlement →</button><button class="btn btn-outline" onclick="tryExample()">Try Example</button></div>
-<div class="result" id="setResult">Press Calculate — your result will appear here.</div>
+<div class="result" id="setResult"><span class="big-num">AED 74,213.70</span><div class="sub-result">≈ Rs 5,583,097 <span class="small muted">(at Rs 75.23 per AED — SBP interbank reference, 11 Dec 2026)</span></div><table class="bill"><tbody><tr><th>Breakdown</th><th class="num">Value</th></tr><tr><td>Unpaid salary: 10 days × AED 500.00 (full wage)</td><td class="num">AED 5,000.00</td></tr><tr><td>Gratuity (Article 51, basic salary)</td><td class="num">AED 50,013.70</td></tr><tr><td>Unused annual leave: 12 days × AED 333.33 (basic only)</td><td class="num">AED 4,000.00</td></tr><tr><td>Notice pay: 30 days × AED 500.00 (full wage)</td><td class="num">AED 15,000.00</td></tr><tr><td>Return ticket</td><td class="num">AED 1,200</td></tr><tr><td>Other dues</td><td class="num">AED 0</td></tr><tr><td>Subtotal</td><td class="num">AED 75,213.70</td></tr><tr><td>Less: lawful deductions</td><td class="num">− AED 1,000</td></tr><tr class="total-row"><td>Your final settlement</td><td class="num">AED 74,213.70</td></tr><tr><td>In PKR (Rs 75.23 / AED)</td><td class="num">Rs 5,583,097</td></tr></tbody></table><p style="margin-top:10px">Gratuity: 2,373 days = 6.50 years → 150.04 days × AED 333.33 = AED 50,013.70. Daily basic wage AED 333.33; daily full wage AED 500.00.</p><p class="small muted">Payable within 14 days of the contract ending (Article 53). Daily wages use salary ÷ 30 — the common convention; the law does not prescribe a divisor (Article 67 treats a month as 30 days). Estimate only.</p></div>
 <div class="row"><button class="btn btn-outline" onclick="udtCopy('setResult')">📋 Copy Result</button><button class="btn btn-outline" onclick="udtShareWhatsApp('setResult')">💬 WhatsApp Share</button><button class="btn btn-outline" onclick="udtPrint()">🖨️ Print</button></div>
 <p class="small muted">100% in your browser · No sign-up · No upload · Estimate only — your contract can give you more than the law, never less. Last checked 7 Dec 2026.</p>
+</div>
+<div class="answer-box">
+<p><b>Short answer:</b> Your full final settlement in the UAE = unpaid salary (full wage) + gratuity (Article 51) + unused leave (basic salary) + notice pay (full wage) + return ticket − lawful deductions only. Your employer must pay everything within <b>14 days</b> of the contract ending (Article 53).</p>
+<p><b>Example:</b> Basic AED 10,000, full wage AED 15,000, 6.5 years of service, 10 unpaid days, 12 unused leave days, 30 notice days not served, ticket AED 1,200, deductions AED 1,000 → <b>AED 74,213.70</b> (about <b>Rs 5,583,097</b>).</p>
+</div>
+
+
 </section>
 
-<div class="ad-slot">Ad space — ads will appear here only after the site has traffic (AdSense, applied later).</div>
 
 <section class="guide">
 <h2>How a UAE Final Settlement Works</h2>
@@ -110,13 +112,13 @@
 <p class="small muted">Estimate only, not legal advice. If your settlement is late, short or refused, complain to MOHRE. Last checked 7 Dec 2026.</p>
 </section>
 
+<div class="tools-list"><a href="../uae-gratuity-calculator/">💼 Gratuity Calculator →</a><a href="../leave-salary-calculator/">🏖️ Leave Salary Calculator →</a><a href="../index.html">🏠 All Tools →</a></div>
+
 <div class="feedback" data-feedback="final-settlement">
 <p>Was this helpful?</p>
 <div class="fb-btns"><button class="btn btn-small" data-vote="yes">👍 Yes</button><button class="btn btn-small btn-outline" data-vote="no">👎 No</button></div>
 <p class="fb-thanks small" style="display:none"></p>
 </div>
-
-<div class="tools-list"><a href="../uae-gratuity-calculator/">💼 Gratuity Calculator →</a><a href="../leave-salary-calculator/">🏖️ Leave Salary Calculator →</a><a href="../index.html">🏠 All Tools →</a></div>
 </main>
 <footer><div class="inner"><div><h3>UAE Daily Tools</h3><p>Free daily tools for UAE expats.</p></div><div><h3>Tools</h3><p><a href="../gold-rate/">Dubai Gold Rate</a><br><a href="../prayer-times-dubai/">Prayer Times Dubai</a><br><a href="./">Final Settlement Calculator</a></p></div><div><h3>About</h3><p>Made by Muhammad Ahmad Raza, Rahim Yar Khan, Pakistan.<br>All processing happens in your browser. Estimate only, not legal advice. Last checked 7 Dec 2026.</p></div><div><h3>More</h3><p><a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../privacy-policy.html">Privacy Policy</a> · <a href="../terms-disclaimer.html">Terms &amp; Disclaimer</a><br>© <span id="year">2026</span> UAE Daily Tools</p></div></div></footer>
 <script src="../assets/js/main.js"></script>
@@ -196,6 +198,7 @@ function tryExample(){
   el.addEventListener("input", calcSettlement);
   el.addEventListener("change", calcSettlement);
 });
+calcSettlement();
 udtLoadRates(function(r){
   if (r) {
     AED_PKR = r.aed_to_pkr.default_rate;

@@ -32,11 +32,7 @@
 <h1>Zakat Calculator 2026: 2.5% Zakat on Cash, Gold &amp; Savings in AED + PKR</h1>
 <p class="sub">Work out zakat on cash, gold, silver and business stock — nisab check, 2.5% calculation, and the result in AED and PKR.</p>
 <p class="trust-stamp">Source: <a href="https://www.awqaf.gov.ae/assets/servicesguide/ServicesGuide-EN.pdf" target="_blank" rel="noopener">Awqaf (General Authority of Islamic Affairs, Endowments &amp; Zakat) — Services Guide 2026</a> · Last checked: 12 Dec 2026 · Calculation version 1.0</p>
-<div class="answer-box">
-<p><b>Short answer:</b> Zakat is <b>2.5%</b> of your zakatable wealth (amount ÷ 40) — cash + gold + silver + business stock, minus debts — if it reaches the nisab and a full lunar year has passed. Gold nisab: 85 g = <b>AED 38,143.75</b>; silver nisab: 595 g = <b>AED 3,076.15</b> (12 Dec 2026 rates).</p>
-<p><b>Example:</b> AED 48,155.00 zakatable wealth → zakat <b>AED 1,203.88</b> (≈ <b>Rs 90,568</b>).</p>
-</div>
-
+<div class="calc-card">
 <h2 style="font-size:18px">Your Zakatable Wealth</h2>
 
 <label for="cash">Cash in hand &amp; in the bank (AED): <span class="hint">Savings, current accounts, cash at home — held for a full lunar year.</span></label>
@@ -80,12 +76,18 @@
 <label for="hawl"><input type="checkbox" id="hawl" checked style="width:auto;height:auto"> I have held this wealth for a full lunar year (hawl) <span class="hint">— about 354 days. Zakat is due only after hawl.</span></label>
 
 <div class="row"><button class="btn" onclick="calcZakat()">Calculate Zakat →</button><button class="btn btn-outline" onclick="tryExample()">Try Example</button></div>
-<div class="result" id="zakatResult">Press Calculate — your result will appear here.</div>
+<div class="result" id="zakatResult"><span class="big-num">AED 1,203.88</span><div class="sub-result">≈ Rs 90,568 <span class="small muted">(at Rs 75.23 per AED — SBP interbank reference, 11 Dec 2026)</span></div><p style="margin-top:10px">Zakat due — your wealth is above the Gold nisab (85 g × AED 448.75) of AED 38,143.75.</p><table class="bill"><tbody><tr><th>Breakdown</th><th class="num">AED</th><th class="num">PKR</th></tr><tr><td>Cash in hand &amp; bank</td><td class="num">40,000.00</td><td class="num">3,009,200</td></tr><tr><td>Gold value (10.000 g 22K × AED 415.50/g)</td><td class="num">4,155.00</td><td class="num">312,581</td></tr><tr><td>Silver value</td><td class="num">2,000.00</td><td class="num">150,460</td></tr><tr><td>Business stock for trade</td><td class="num">5,000.00</td><td class="num">376,150</td></tr><tr><td>Less: debts &amp; liabilities</td><td class="num">−3,000.00</td><td class="num">−225,690</td></tr><tr class="total-row"><td>Net zakatable wealth</td><td class="num">48,155.00</td><td class="num">3,622,701</td></tr><tr><td>Gold nisab (85 g × AED 448.75) (chosen)</td><td class="num">38,143.75</td><td class="num">2,869,554</td></tr><tr><td>Silver nisab (595 g) (for comparison)</td><td class="num">3,076.15</td><td class="num">231,419</td></tr><tr class="total-row"><td>Zakat due (2.5% ÷ 40)</td><td class="num">1,203.88</td><td class="num">90,568</td></tr></tbody></table><p class="small muted">Gold rate 24K AED 448.75/g (12 Dec 2026, 04:00 GST, Dubai City of Gold). Silver AED 5.17/g is an indicative market price — sources quoted AED 5.03–5.06/g this morning. Religious guidance only, not financial advice; for a personal ruling ask a scholar (Awqaf fatwa helpline 800 600).</p></div>
 <div class="row"><button class="btn btn-outline" onclick="udtCopy('zakatResult')">📋 Copy Result</button><button class="btn btn-outline" onclick="udtShareWhatsApp('zakatResult')">💬 WhatsApp Share</button><button class="btn btn-outline" onclick="udtPrint()">🖨️ Print</button></div>
 <p class="small muted">100% in your browser · No sign-up · No upload · Religious guidance, not financial advice. Gold rate 12 Dec 2026, 04:00 GST (Dubai City of Gold, via Al Romaizan). Last checked 12 Dec 2026.</p>
+</div>
+<div class="answer-box">
+<p><b>Short answer:</b> Zakat is <b>2.5%</b> of your zakatable wealth (amount ÷ 40) — cash + gold + silver + business stock, minus debts — if it reaches the nisab and a full lunar year has passed. Gold nisab: 85 g = <b>AED 38,143.75</b>; silver nisab: 595 g = <b>AED 3,076.15</b> (12 Dec 2026 rates).</p>
+<p><b>Example:</b> AED 48,155.00 zakatable wealth → zakat <b>AED 1,203.88</b> (≈ <b>Rs 90,568</b>).</p>
+</div>
+
+
 </section>
 
-<div class="ad-slot">Ad space — ads will appear here only after the site has traffic (AdSense, applied later).</div>
 
 <section class="guide">
 <h2>How Zakat Is Calculated</h2>
@@ -135,13 +137,13 @@
 <p class="small muted">Religious guidance only, not financial advice. For a personal ruling, contact Awqaf's fatwa service (toll-free 800 600) or a qualified scholar. Last checked 12 Dec 2026.</p>
 </section>
 
+<div class="tools-list"><a href="../gold-rate/">🥇 Dubai Gold Rate Today →</a><a href="../prayer-times-dubai/">🕌 Prayer Times Dubai →</a><a href="../aed-to-pkr-converter/">💱 AED to PKR Converter →</a></div>
+
 <div class="feedback" data-feedback="zakat-calculator">
 <p>Was this helpful?</p>
 <div class="fb-btns"><button class="btn btn-small" data-vote="yes">👍 Yes</button><button class="btn btn-small btn-outline" data-vote="no">👎 No</button></div>
 <p class="fb-thanks small" style="display:none"></p>
 </div>
-
-<div class="tools-list"><a href="../gold-rate/">🥇 Dubai Gold Rate Today →</a><a href="../prayer-times-dubai/">🕌 Prayer Times Dubai →</a><a href="../aed-to-pkr-converter/">💱 AED to PKR Converter →</a></div>
 </main>
 <footer><div class="inner"><div><h3>UAE Daily Tools</h3><p>Free daily tools for UAE expats.</p></div><div><h3>Tools</h3><p><a href="../gold-rate/">Dubai Gold Rate</a><br><a href="../prayer-times-dubai/">Prayer Times Dubai</a><br><a href="../uae-gratuity-calculator/">Gratuity Calculator</a></p></div><div><h3>About</h3><p>Made by Muhammad Ahmad Raza, Rahim Yar Khan, Pakistan.<br>All processing happens in your browser. Estimate only. Last checked 12 Dec 2026.</p></div><div><h3>More</h3><p><a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../privacy-policy.html">Privacy Policy</a> · <a href="../terms-disclaimer.html">Terms &amp; Disclaimer</a><br>© <span id="year">2026</span> UAE Daily Tools</p></div></div></footer>
 <script src="../assets/js/main.js"></script>
@@ -245,6 +247,7 @@ document.querySelectorAll("#nisabChips .chip").forEach(function(c){
   el.addEventListener("input", calcZakat);
   el.addEventListener("change", calcZakat);
 });
+calcZakat();
 /* NOTE: main.js udtLoadRates() does not list /zakat-calculator/ in its ratesPath(),
    so it would fetch data/rates.json (wrong path) and fail silently. Fetch directly
    instead; the coordinator should add this path to main.js ratesPath(). */

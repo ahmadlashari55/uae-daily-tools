@@ -32,11 +32,7 @@
 <h1>UAE Overtime Calculator 2026: 25% Day, 50% Night Pay in AED + PKR</h1>
 <p class="sub">Work out your overtime pay — daytime at +25%, night (10 PM–4 AM) at +50% — under Article 19, in AED and PKR.</p>
 <p class="trust-stamp">Source: <a href="https://u.ae/en/information-and-services/jobs/employment-in-the-private-sector/working-hours-and-overtime" target="_blank" rel="noopener">Federal Decree-Law No. 33 of 2021, Articles 17, 19 and 67 (u.ae / MOHRE)</a> · Last checked: 7 Dec 2026 · Calculation version 1.0</p>
-<div class="answer-box">
-<p><b>Short answer:</b> Overtime is paid on your <b>basic salary only</b>. Hourly rate = basic salary ÷ 30 ÷ 8. Daytime overtime pays <b>1.25×</b> that rate; overtime between <b>10 PM and 4 AM</b> pays <b>1.5×</b> (shift workers stay at 1.25×). Overtime is capped at <b>2 hours a day</b>.</p>
-<p><b>Example:</b> Basic AED 9,000, 10 daytime hours + 4 night hours in the month → <b>AED 693.75</b> (about <b>Rs 52,191</b>).</p>
-</div>
-
+<div class="calc-card">
 <label for="basic">Monthly basic salary (AED): <span class="hint">Basic salary only — allowances do not count for overtime.</span></label>
 <input type="number" id="basic" value="9000" min="0" step="any">
 <label for="hoursDay">Normal working hours per day: <span class="hint">8 normally, 6 in Ramadan (2 hours shorter).</span></label>
@@ -49,12 +45,18 @@
 <input type="number" id="restHours" value="0" min="0" step="any">
 <label for="shift"><input type="checkbox" id="shift" style="width:auto"> I work on a shift pattern (night hours stay at 1.25×)</label>
 <div class="row"><button class="btn" onclick="calcOvertime()">Calculate Overtime Pay →</button><button class="btn btn-outline" onclick="tryExample()">Try Example</button></div>
-<div class="result" id="otResult">Press Calculate — your result will appear here.</div>
+<div class="result" id="otResult"><span class="big-num">AED 693.75</span><div class="sub-result">≈ Rs 52,191 <span class="small muted">(at Rs 75.23 per AED — SBP interbank reference, 11 Dec 2026)</span></div><table class="bill"><tbody><tr><th>Breakdown</th><th class="num">Value</th></tr><tr><td>Monthly basic salary</td><td class="num">AED 9,000</td></tr><tr><td>Hourly rate (basic ÷ 30 ÷ 8)</td><td class="num">AED 37.50</td></tr><tr><td>Daytime hour (1.25×)</td><td class="num">AED 46.88</td></tr><tr><td>Night hour (10 PM–4 AM, 1.5×)</td><td class="num">AED 56.25</td></tr><tr><td>Rest-day / holiday hour (1.5×)</td><td class="num">AED 56.25</td></tr><tr><td>Daytime overtime: 10 hrs × AED 46.88</td><td class="num">AED 468.75</td></tr><tr><td>Night overtime: 4 hrs × AED 56.25</td><td class="num">AED 225.00</td></tr><tr><td>Rest-day / holiday: 0 hrs × AED 56.25</td><td class="num">AED 0.00</td></tr><tr class="total-row"><td>Your overtime pay</td><td class="num">AED 693.75</td></tr><tr><td>In PKR (Rs 75.23 / AED)</td><td class="num">Rs 52,191</td></tr></tbody></table><p class="small muted">Hourly rate = basic salary ÷ 30 ÷ normal hours per day — a convention built from Article 67 (a month is 30 days) and Article 17 (8 hours a day, 6 in Ramadan); the law prescribes no hourly formula. Night window is 10 PM–4 AM (Article 19(3)). Overtime is on basic salary only. Estimate only.</p></div>
 <div class="row"><button class="btn btn-outline" onclick="udtCopy('otResult')">📋 Copy Result</button><button class="btn btn-outline" onclick="udtShareWhatsApp('otResult')">💬 WhatsApp Share</button><button class="btn btn-outline" onclick="udtPrint()">🖨️ Print</button></div>
 <p class="small muted">100% in your browser · No sign-up · No upload · Estimate only — your contract can give you more than the law, never less. Last checked 7 Dec 2026.</p>
+</div>
+<div class="answer-box">
+<p><b>Short answer:</b> Overtime is paid on your <b>basic salary only</b>. Hourly rate = basic salary ÷ 30 ÷ 8. Daytime overtime pays <b>1.25×</b> that rate; overtime between <b>10 PM and 4 AM</b> pays <b>1.5×</b> (shift workers stay at 1.25×). Overtime is capped at <b>2 hours a day</b>.</p>
+<p><b>Example:</b> Basic AED 9,000, 10 daytime hours + 4 night hours in the month → <b>AED 693.75</b> (about <b>Rs 52,191</b>).</p>
+</div>
+
+
 </section>
 
-<div class="ad-slot">Ad space — ads will appear here only after the site has traffic (AdSense, applied later).</div>
 
 <section class="guide">
 <h2>How UAE Overtime Pay Works (Article 19)</h2>
@@ -101,13 +103,13 @@
 <p class="small muted">Estimate only, not legal advice. If your overtime pay is short or refused, complain to MOHRE. Last checked 7 Dec 2026.</p>
 </section>
 
+<div class="tools-list"><a href="../leave-salary-calculator/">🏖️ Leave Salary Calculator →</a><a href="../final-settlement-calculator/">🧾 Final Settlement Calculator →</a><a href="../index.html">🏠 All Tools →</a></div>
+
 <div class="feedback" data-feedback="overtime">
 <p>Was this helpful?</p>
 <div class="fb-btns"><button class="btn btn-small" data-vote="yes">👍 Yes</button><button class="btn btn-small btn-outline" data-vote="no">👎 No</button></div>
 <p class="fb-thanks small" style="display:none"></p>
 </div>
-
-<div class="tools-list"><a href="../leave-salary-calculator/">🏖️ Leave Salary Calculator →</a><a href="../final-settlement-calculator/">🧾 Final Settlement Calculator →</a><a href="../index.html">🏠 All Tools →</a></div>
 </main>
 <footer><div class="inner"><div><h3>UAE Daily Tools</h3><p>Free daily tools for UAE expats.</p></div><div><h3>Tools</h3><p><a href="../gold-rate/">Dubai Gold Rate</a><br><a href="../prayer-times-dubai/">Prayer Times Dubai</a><br><a href="./">Overtime Calculator</a></p></div><div><h3>About</h3><p>Made by Muhammad Ahmad Raza, Rahim Yar Khan, Pakistan.<br>All processing happens in your browser. Estimate only, not legal advice. Last checked 7 Dec 2026.</p></div><div><h3>More</h3><p><a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../privacy-policy.html">Privacy Policy</a> · <a href="../terms-disclaimer.html">Terms &amp; Disclaimer</a><br>© <span id="year">2026</span> UAE Daily Tools</p></div></div></footer>
 <script src="../assets/js/main.js"></script>
@@ -161,6 +163,7 @@ function tryExample(){
   el.addEventListener("input", calcOvertime);
   el.addEventListener("change", calcOvertime);
 });
+calcOvertime();
 udtLoadRates(function(r){
   if (r) {
     AED_PKR = r.aed_to_pkr.default_rate;

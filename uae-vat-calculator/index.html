@@ -32,11 +32,7 @@
 <h1>UAE VAT Calculator 2026: Add or Remove 5% VAT in AED and PKR</h1>
 <p class="sub">Add 5% VAT to any amount or remove VAT from a VAT-inclusive price — instant result, in AED and PKR, with a full breakdown.</p>
 <p class="trust-stamp">Source: <a href="https://tax.gov.ae/en/taxes/Vat.aspx" target="_blank" rel="noopener">Federal Tax Authority (FTA) — VAT, Federal Decree-Law No. 8 of 2017, Article 3</a> · Last checked: 6 Dec 2026 · Calculation version 1.0</p>
-<div class="answer-box">
-<p><b>Short answer:</b> The UAE standard VAT rate is <b>5%</b> (since 1 Jan 2018, the same rate in every emirate). Most goods and services carry 5% — some are zero-rated (0%) and some are exempt.</p>
-<p><b>Example:</b> On an AED 1,000 item (before VAT), VAT = 1,000 × 5% = <b>AED 50.00</b>, total <b>AED 1,050.00</b> — about <b>Rs 78,992</b>.</p>
-</div>
-
+<div class="calc-card">
 <label for="amount">Amount (AED):</label>
 <input type="number" id="amount" value="1000" min="0" step="any">
 <label for="mode">Calculation mode:</label>
@@ -45,12 +41,18 @@
 <select id="purpose"><option value="goods" selected>Goods (e.g. shopping, electronics, groceries)</option><option value="services">Services (e.g. repair, salon, consultancy, delivery)</option><option value="both">Both / not sure</option></select>
 <p class="small muted" id="purposeNote">Goods: most goods carry 5% VAT. Exception: investment-grade precious metals (99%+ purity) are zero-rated, and 5% VAT applies to the making charges on gold jewellery — not to the gold value.</p>
 <div class="row"><button class="btn" onclick="calcVat()">Calculate VAT →</button><button class="btn btn-outline" onclick="tryExample()">Try Example</button></div>
-<div class="result" id="vatResult">Press Calculate — your result will appear here.</div>
+<div class="result" id="vatResult"><span class="big-num">AED 1,050.00</span><div class="sub-result">Total to pay (incl. VAT) · ≈ Rs 78,992 <span class="small muted">(at Rs 75.23 per AED — SBP interbank reference, 11 Dec 2026)</span></div><table class="bill"><tbody><tr><th>Breakdown (Add VAT, 5% VAT)</th><th class="num">AED</th><th class="num">PKR</th></tr><tr><td>Net amount (before VAT)</td><td class="num">1,000.00</td><td class="num">75,230</td></tr><tr><td>VAT 5%</td><td class="num">50.00</td><td class="num">3,762</td></tr><tr class="total-row"><td>Total to pay</td><td class="num">1,050.00</td><td class="num">78,992</td></tr></tbody></table><p style="margin-top:10px">VAT = AED 1,000.00 × 5% = AED 50.00 · Total = AED 1,000.00 × 1.05 = AED 1,050.00.</p><p class="small muted">Standard UAE VAT rate 5% (Federal Decree-Law No. 8 of 2017, Article 3). This calculator only adds or removes 5% — it does not decide whether a supply is zero-rated or exempt. Estimate only.</p></div>
 <div class="row"><button class="btn btn-outline" onclick="udtCopy('vatResult')">📋 Copy Result</button><button class="btn btn-outline" onclick="udtShareWhatsApp('vatResult')">💬 WhatsApp Share</button><button class="btn btn-outline" onclick="udtPrint()">🖨️ Print</button></div>
 <p class="small muted">100% in your browser · No sign-up · No upload · Estimate only — based on the standard 5% rate. Last checked 6 Dec 2026.</p>
+</div>
+<div class="answer-box">
+<p><b>Short answer:</b> The UAE standard VAT rate is <b>5%</b> (since 1 Jan 2018, the same rate in every emirate). Most goods and services carry 5% — some are zero-rated (0%) and some are exempt.</p>
+<p><b>Example:</b> On an AED 1,000 item (before VAT), VAT = 1,000 × 5% = <b>AED 50.00</b>, total <b>AED 1,050.00</b> — about <b>Rs 78,992</b>.</p>
+</div>
+
+
 </section>
 
-<div class="ad-slot">Ad space — ads will appear here only after the site has traffic (AdSense, applied later).</div>
 
 <section class="guide">
 <h2>How VAT Works in the UAE</h2>
@@ -110,13 +112,13 @@
 <p class="small muted">Estimate only, not tax or legal advice. VAT treatment depends on each supply's own conditions — confirm with the FTA or your accountant before filing or invoicing. Last checked 6 Dec 2026.</p>
 </section>
 
+<div class="tools-list"><a href="../gold-rate/">🥇 Dubai Gold Rate Today →</a><a href="../uae-gratuity-calculator/">💼 UAE Gratuity Calculator →</a><a href="../aed-to-pkr-converter/">💱 AED to PKR Converter →</a><a href="../index.html">🏠 All Tools →</a></div>
+
 <div class="feedback" data-feedback="uae-vat-calculator">
 <p>Was this helpful?</p>
 <div class="fb-btns"><button class="btn btn-small" data-vote="yes">👍 Yes</button><button class="btn btn-small btn-outline" data-vote="no">👎 No</button></div>
 <p class="fb-thanks small" style="display:none"></p>
 </div>
-
-<div class="tools-list"><a href="../gold-rate/">🥇 Dubai Gold Rate Today →</a><a href="../uae-gratuity-calculator/">💼 UAE Gratuity Calculator →</a><a href="../aed-to-pkr-converter/">💱 AED to PKR Converter →</a><a href="../index.html">🏠 All Tools →</a></div>
 </main>
 <footer><div class="inner"><div><h3>UAE Daily Tools</h3><p>Free daily tools for UAE expats.</p></div><div><h3>Tools</h3><p><a href="../gold-rate/">Dubai Gold Rate</a><br><a href="../prayer-times-dubai/">Prayer Times Dubai</a><br><a href="../uae-gratuity-calculator/">Gratuity Calculator</a><br><a href="./">VAT Calculator</a></p></div><div><h3>About</h3><p>Made by Muhammad Ahmad Raza, Rahim Yar Khan, Pakistan.<br>All processing happens in your browser. Estimate only. Last checked 6 Dec 2026.</p></div><div><h3>More</h3><p><a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../privacy-policy.html">Privacy Policy</a> · <a href="../terms-disclaimer.html">Terms &amp; Disclaimer</a><br>© <span id="year">2026</span> UAE Daily Tools</p></div></div></footer>
 <script src="../assets/js/main.js"></script>
@@ -173,6 +175,7 @@ function tryExample(){
   el.addEventListener("input", calcVat);
   el.addEventListener("change", calcVat);
 });
+calcVat();
 /* rates.json: fetch directly — shared udtLoadRates() path helper does not
    yet list this folder (coordinator to add it to main.js ratesPath). */
 fetch("../data/rates.json").then(function(r){ return r.json(); }).then(function(j){

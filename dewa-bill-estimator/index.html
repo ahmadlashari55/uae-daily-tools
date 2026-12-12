@@ -32,6 +32,30 @@
 <h1>DEWA Bill Estimator 2026: Dubai Electricity &amp; Water Bill Calculator</h1>
 <p class="sub">Estimate your DEWA bill — electricity and water slabs, fuel surcharge, 5% VAT, sewerage and housing fee, in AED and PKR.</p>
 <p class="trust-stamp">Source: <a href="https://www.dewa.gov.ae/en/consumer/billing/slab-tariff" target="_blank" rel="noopener">DEWA Slab Tariff + Executive Council Resolution No. 16 of 2011</a> · Last checked: 6 Dec 2026 · Calculation version 1.0</p>
+<div class="calc-card">
+<label for="elecKwh">Electricity used this month (kWh): <span class="hint">Check your last DEWA bill or meter — a 1-bed flat is often 400–800 kWh, a villa 2,000–5,000 kWh.</span></label>
+<input type="number" id="elecKwh" value="3500" min="0" step="any">
+<label for="waterUse">Water used this month:</label>
+<input type="number" id="waterUse" value="30" min="0" step="any">
+<label for="waterUnit">Water unit:</label>
+<select id="waterUnit"><option value="m3" selected>Cubic metres (m³) — as billed since March 2025</option><option value="gal">Imperial gallons</option></select>
+<label for="rent">Annual rent (AED) — for the housing fee: <span class="hint">5% of annual rent, split over 12 months. Leave 0 if you do not pay it.</span></label>
+<input type="number" id="rent" value="60000" min="0" step="any">
+<label for="elecMeter">Electricity meter type:</label>
+<select id="elecMeter"><option value="5" selected>Type 1 — AED 5/month (most homes)</option><option value="6">Type 2 — AED 6/month</option><option value="35">Type 3 — AED 35/month</option></select>
+<label for="waterMeter">Water meter type:</label>
+<select id="waterMeter"><option value="5" selected>Type 1 — AED 5/month (most homes)</option><option value="7">Type 2 — AED 7/month</option></select>
+<label for="fuelElec">Fuel surcharge — electricity (fils/kWh): <span class="hint">DEWA sets this monthly. December 2026: 6 fils.</span></label>
+<input type="number" id="fuelElec" value="6" min="0" step="any">
+<label for="fuelWater">Fuel surcharge — water (AED/m³): <span class="hint">December 2026: AED 1.10.</span></label>
+<input type="number" id="fuelWater" value="1.10" min="0" step="any">
+<label for="sewerage"><input type="checkbox" id="sewerage" checked style="width:auto;height:auto"> Add sewerage charge (AED 4.40/m³) <span class="hint">Only if your property is on the public sewerage network. UAE nationals are exempt.</span></label>
+<label for="housing"><input type="checkbox" id="housing" checked style="width:auto;height:auto"> Add housing fee (5% of annual rent ÷ 12) <span class="hint">Dubai Municipality fee, collected via the DEWA bill — not a DEWA charge.</span></label>
+<div class="row"><button class="btn" onclick="calcDewa()">Calculate DEWA Bill →</button><button class="btn btn-outline" onclick="tryExample()">Try Example</button></div>
+<div class="result" id="dewaResult"><span class="big-num">AED 1,837.67</span><div class="sub-result">≈ Rs 138,248 <span class="small muted">(at Rs 75.23 per AED — SBP interbank reference, 11 Dec 2026)</span></div><table class="bill"><tbody><tr><th>Breakdown (3,500 kWh · 30.00 m³)</th><th class="num">AED</th><th class="num">PKR</th></tr><tr><td>Electricity<br><span class="small muted">2,000 kWh × AED 0.23 + 1,500 kWh × AED 0.28</span></td><td class="num">880.00</td><td class="num">66,202</td></tr><tr><td>Water<br><span class="small muted">27 m³ × AED 7.70 + 3 m³ × AED 8.80</span></td><td class="num">234.30</td><td class="num">17,626</td></tr><tr><td>Fuel surcharge (6.00 fils/kWh + AED 1.10/m³)</td><td class="num">243.00</td><td class="num">18,281</td></tr><tr><td>Meter charges (electricity + water)</td><td class="num">10.00</td><td class="num">752</td></tr><tr><td>Subtotal</td><td class="num">1,367.30</td><td class="num">102,862</td></tr><tr><td>VAT 5% (on subtotal only)</td><td class="num">68.37</td><td class="num">5,143</td></tr><tr><td>Sewerage (AED 4.40/m³)</td><td class="num">132.00</td><td class="num">9,930</td></tr><tr><td>Housing fee (5% of annual rent ÷ 12)</td><td class="num">250.00</td><td class="num">18,808</td></tr><tr><td>Knowledge + Innovation Dirhams</td><td class="num">20.00</td><td class="num">1,505</td></tr><tr class="total-row"><td>Estimated monthly bill</td><td class="num">1,837.67</td><td class="num">138,248</td></tr></tbody></table><p class="small muted">Slabs per DEWA Slab Tariff (Resolution No. 16 of 2011), last checked 6 Dec 2026. Fuel surcharge December 2026. Estimate only — your real bill depends on your meter type, sewerage connection and that month's surcharge.</p></div>
+<div class="row"><button class="btn btn-outline" onclick="udtCopy('dewaResult')">📋 Copy Result</button><button class="btn btn-outline" onclick="udtShareWhatsApp('dewaResult')">💬 WhatsApp Share</button><button class="btn btn-outline" onclick="udtPrint()">🖨️ Print</button></div>
+<p class="small muted">100% in your browser · No sign-up · No upload · Estimate only — your real bill depends on your meter type, sewerage connection and that month's fuel surcharge. Last checked 6 Dec 2026.</p>
+</div>
 <div class="answer-box">
 <p><b>Short answer:</b> In December 2026, electricity in Dubai costs <b>23–38 fils/kWh</b> (4 slabs) and water costs <b>AED 7.70–10.12 per m³</b> (3 slabs), plus a fuel surcharge and 5% VAT. Sewerage and the housing fee are added separately after that.</p>
 <p><b>Example:</b> 3,500 kWh electricity + 30 m³ water + AED 60,000 annual rent = <b>AED 1,837.67</b> per month (about <b>Rs 138,248</b>).</p>
@@ -53,31 +77,9 @@
 </table></div>
 <p class="small muted">Fuel surcharge (Dec 2026): electricity 6 fils/kWh, water AED 1.10/m³ — set monthly by DEWA. Meter charges: electricity Type 1 AED 5 / Type 2 AED 6 / Type 3 AED 35; water Type 1 AED 5 / Type 2 AED 7. Knowledge Dirham AED 10 + Innovation Dirham AED 10 per bill. Sewerage: AED 4.40/m³ (2.0 fils/gal in 2026). 5% VAT applies to electricity + water + fuel surcharge + meter charges only.</p>
 
-<label for="elecKwh">Electricity used this month (kWh): <span class="hint">Check your last DEWA bill or meter — a 1-bed flat is often 400–800 kWh, a villa 2,000–5,000 kWh.</span></label>
-<input type="number" id="elecKwh" value="3500" min="0" step="any">
-<label for="waterUse">Water used this month:</label>
-<input type="number" id="waterUse" value="30" min="0" step="any">
-<label for="waterUnit">Water unit:</label>
-<select id="waterUnit"><option value="m3" selected>Cubic metres (m³) — as billed since March 2025</option><option value="gal">Imperial gallons</option></select>
-<label for="rent">Annual rent (AED) — for the housing fee: <span class="hint">5% of annual rent, split over 12 months. Leave 0 if you do not pay it.</span></label>
-<input type="number" id="rent" value="60000" min="0" step="any">
-<label for="elecMeter">Electricity meter type:</label>
-<select id="elecMeter"><option value="5" selected>Type 1 — AED 5/month (most homes)</option><option value="6">Type 2 — AED 6/month</option><option value="35">Type 3 — AED 35/month</option></select>
-<label for="waterMeter">Water meter type:</label>
-<select id="waterMeter"><option value="5" selected>Type 1 — AED 5/month (most homes)</option><option value="7">Type 2 — AED 7/month</option></select>
-<label for="fuelElec">Fuel surcharge — electricity (fils/kWh): <span class="hint">DEWA sets this monthly. December 2026: 6 fils.</span></label>
-<input type="number" id="fuelElec" value="6" min="0" step="any">
-<label for="fuelWater">Fuel surcharge — water (AED/m³): <span class="hint">December 2026: AED 1.10.</span></label>
-<input type="number" id="fuelWater" value="1.10" min="0" step="any">
-<label for="sewerage"><input type="checkbox" id="sewerage" checked style="width:auto;height:auto"> Add sewerage charge (AED 4.40/m³) <span class="hint">Only if your property is on the public sewerage network. UAE nationals are exempt.</span></label>
-<label for="housing"><input type="checkbox" id="housing" checked style="width:auto;height:auto"> Add housing fee (5% of annual rent ÷ 12) <span class="hint">Dubai Municipality fee, collected via the DEWA bill — not a DEWA charge.</span></label>
-<div class="row"><button class="btn" onclick="calcDewa()">Calculate DEWA Bill →</button><button class="btn btn-outline" onclick="tryExample()">Try Example</button></div>
-<div class="result" id="dewaResult">Press Calculate — your result will appear here.</div>
-<div class="row"><button class="btn btn-outline" onclick="udtCopy('dewaResult')">📋 Copy Result</button><button class="btn btn-outline" onclick="udtShareWhatsApp('dewaResult')">💬 WhatsApp Share</button><button class="btn btn-outline" onclick="udtPrint()">🖨️ Print</button></div>
-<p class="small muted">100% in your browser · No sign-up · No upload · Estimate only — your real bill depends on your meter type, sewerage connection and that month's fuel surcharge. Last checked 6 Dec 2026.</p>
+
 </section>
 
-<div class="ad-slot">Ad space — ads will appear here only after the site has traffic (AdSense, applied later).</div>
 
 <section class="guide">
 <h2>How the DEWA Bill Works</h2>
@@ -123,13 +125,13 @@
 <p class="small muted">Estimate only, not a DEWA bill. Confirm the latest tariff and fuel surcharge on dewa.gov.ae. Last checked 6 Dec 2026.</p>
 </section>
 
+<div class="tools-list"><a href="../gold-rate/">🪙 Dubai Gold Rate →</a><a href="../uae-gratuity-calculator/">💼 UAE Gratuity Calculator →</a><a href="../uae-visa-fee-calculator/">🛂 UAE Visa Fee Calculator →</a><a href="../index.html">🏠 All Tools →</a></div>
+
 <div class="feedback" data-feedback="dewa-bill-estimator">
 <p>Was this helpful?</p>
 <div class="fb-btns"><button class="btn btn-small" data-vote="yes">👍 Yes</button><button class="btn btn-small btn-outline" data-vote="no">👎 No</button></div>
 <p class="fb-thanks small" style="display:none"></p>
 </div>
-
-<div class="tools-list"><a href="../gold-rate/">🪙 Dubai Gold Rate →</a><a href="../uae-gratuity-calculator/">💼 UAE Gratuity Calculator →</a><a href="../uae-visa-fee-calculator/">🛂 UAE Visa Fee Calculator →</a><a href="../index.html">🏠 All Tools →</a></div>
 </main>
 <footer><div class="inner"><div><h3>UAE Daily Tools</h3><p>Free daily tools for UAE expats.</p></div><div><h3>Tools</h3><p><a href="./">DEWA Bill Estimator</a><br><a href="../gold-rate/">Dubai Gold Rate</a><br><a href="../prayer-times-dubai/">Prayer Times Dubai</a><br><a href="../uae-gratuity-calculator/">Gratuity Calculator</a><br><a href="../uae-visa-fee-calculator/">Visa Fee Calculator</a><br><a href="../aed-to-pkr-converter/">AED to PKR Converter</a></p></div><div><h3>About</h3><p>Made by Muhammad Ahmad Raza, Rahim Yar Khan, Pakistan.<br>All processing happens in your browser. Estimate only. Last checked 6 Dec 2026.</p></div><div><h3>More</h3><p><a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../privacy-policy.html">Privacy Policy</a> · <a href="../terms-disclaimer.html">Terms &amp; Disclaimer</a><br>© <span id="year">2026</span> UAE Daily Tools</p></div></div></footer>
 <script src="../assets/js/main.js"></script>
@@ -223,6 +225,7 @@ function tryExample(){
   el.addEventListener("input", calcDewa);
   el.addEventListener("change", calcDewa);
 });
+calcDewa();
 udtLoadRates(function(r){
   if (r) {
     if (r.dewa) {

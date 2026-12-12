@@ -32,11 +32,7 @@
 <h1>UAE Leave Salary Calculator 2026: Annual Leave Pay in AED + PKR</h1>
 <p class="sub">Work out your annual leave salary — full wage while on leave, or basic salary for encashment — under Article 29, in AED and PKR.</p>
 <p class="trust-stamp">Source: <a href="https://u.ae/en/information-and-services/jobs/employment-in-the-private-sector/leaves" target="_blank" rel="noopener">Federal Decree-Law No. 33 of 2021, Article 29 (u.ae / MOHRE)</a> · Last checked: 7 Dec 2026 · Calculation version 1.0</p>
-<div class="answer-box">
-<p><b>Short answer:</b> You get <b>30 calendar days</b> of paid annual leave per year after one year of service (2 days per month for 6–12 months). Your annual leave salary in the UAE is your <b>full wage</b> (basic + allowances) while on leave; unused leave paid in cash at the end is on <b>basic salary only</b>. Daily rate = monthly salary ÷ 30.</p>
-<p><b>Example:</b> Basic AED 10,000 + allowances AED 5,000, 30 days of leave → <b>AED 15,000</b> while on leave (about <b>Rs 1,128,450</b>). The same 30 days encashed at the end would be <b>AED 10,000</b>.</p>
-</div>
-
+<div class="calc-card">
 <label for="basic">Monthly basic salary (AED):</label>
 <input type="number" id="basic" value="10000" min="0" step="any">
 <label for="allow">Monthly allowances (AED): <span class="hint">Housing, transport and other regular allowances — paid while on leave, not in encashment.</span></label>
@@ -48,12 +44,18 @@
 <label for="mode">What are you working out?</label>
 <select id="mode"><option value="taking" selected>Taking annual leave — full wage</option><option value="encash">Encashment at end of employment — basic salary only</option></select>
 <div class="row"><button class="btn" onclick="calcLeave()">Calculate Leave Salary →</button><button class="btn btn-outline" onclick="tryExample()">Try Example</button></div>
-<div class="result" id="leaveResult">Press Calculate — your result will appear here.</div>
+<div class="result" id="leaveResult"><span class="big-num">AED 15,000</span><div class="sub-result">≈ Rs 1,128,450 <span class="small muted">(at Rs 75.23 per AED — SBP interbank reference, 11 Dec 2026)</span></div><table class="bill"><tbody><tr><th>Breakdown</th><th class="num">Value</th></tr><tr><td>Monthly basic salary</td><td class="num">AED 10,000</td></tr><tr><td>Monthly allowances</td><td class="num">AED 5,000</td></tr><tr><td>Full monthly wage (basic + allowances)</td><td class="num">AED 15,000</td></tr><tr><td>Leave entitlement (12 months of service)</td><td class="num">30.0 days</td></tr><tr><td>Leave days in this calculation</td><td class="num">30 days</td></tr><tr><td>Daily full wage (÷ 30)</td><td class="num">AED 500.00</td></tr><tr><td>Daily basic wage (÷ 30)</td><td class="num">AED 333.33</td></tr><tr class="total-row"><td>Leave salary while on leave (full wage)</td><td class="num">AED 15,000</td></tr><tr><td>If you encashed these days instead (basic only)</td><td class="num">AED 10,000</td></tr><tr><td>In PKR (Rs 75.23 / AED)</td><td class="num">Rs 1,128,450</td></tr></tbody></table><p style="margin-top:10px">With 12 months of service your entitlement is about 30.0 days (30 days per year, plus pro-rata for the part year).</p><p class="small muted">Daily rate = monthly wage ÷ 30 (Article 67 treats a month as 30 days). Leave taken is paid at full wage (Article 29); encashment at the end is on basic salary only (Article 29(9)). Leave salary is paid before the leave starts. Estimate only.</p></div>
 <div class="row"><button class="btn btn-outline" onclick="udtCopy('leaveResult')">📋 Copy Result</button><button class="btn btn-outline" onclick="udtShareWhatsApp('leaveResult')">💬 WhatsApp Share</button><button class="btn btn-outline" onclick="udtPrint()">🖨️ Print</button></div>
 <p class="small muted">100% in your browser · No sign-up · No upload · Estimate only — your contract can give you more than the law, never less. Last checked 7 Dec 2026.</p>
+</div>
+<div class="answer-box">
+<p><b>Short answer:</b> You get <b>30 calendar days</b> of paid annual leave per year after one year of service (2 days per month for 6–12 months). Your annual leave salary in the UAE is your <b>full wage</b> (basic + allowances) while on leave; unused leave paid in cash at the end is on <b>basic salary only</b>. Daily rate = monthly salary ÷ 30.</p>
+<p><b>Example:</b> Basic AED 10,000 + allowances AED 5,000, 30 days of leave → <b>AED 15,000</b> while on leave (about <b>Rs 1,128,450</b>). The same 30 days encashed at the end would be <b>AED 10,000</b>.</p>
+</div>
+
+
 </section>
 
-<div class="ad-slot">Ad space — ads will appear here only after the site has traffic (AdSense, applied later).</div>
 
 <section class="guide">
 <h2>How UAE Annual Leave Salary Works (Article 29)</h2>
@@ -100,13 +102,13 @@
 <p class="small muted">Estimate only, not legal advice. If your leave pay is short or refused, complain to MOHRE. Last checked 7 Dec 2026.</p>
 </section>
 
+<div class="tools-list"><a href="../uae-gratuity-calculator/">💼 Gratuity Calculator →</a><a href="../final-settlement-calculator/">🧾 Final Settlement Calculator →</a><a href="../index.html">🏠 All Tools →</a></div>
+
 <div class="feedback" data-feedback="leave-salary">
 <p>Was this helpful?</p>
 <div class="fb-btns"><button class="btn btn-small" data-vote="yes">👍 Yes</button><button class="btn btn-small btn-outline" data-vote="no">👎 No</button></div>
 <p class="fb-thanks small" style="display:none"></p>
 </div>
-
-<div class="tools-list"><a href="../uae-gratuity-calculator/">💼 Gratuity Calculator →</a><a href="../final-settlement-calculator/">🧾 Final Settlement Calculator →</a><a href="../index.html">🏠 All Tools →</a></div>
 </main>
 <footer><div class="inner"><div><h3>UAE Daily Tools</h3><p>Free daily tools for UAE expats.</p></div><div><h3>Tools</h3><p><a href="../gold-rate/">Dubai Gold Rate</a><br><a href="../prayer-times-dubai/">Prayer Times Dubai</a><br><a href="./">Leave Salary Calculator</a></p></div><div><h3>About</h3><p>Made by Muhammad Ahmad Raza, Rahim Yar Khan, Pakistan.<br>All processing happens in your browser. Estimate only, not legal advice. Last checked 7 Dec 2026.</p></div><div><h3>More</h3><p><a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../privacy-policy.html">Privacy Policy</a> · <a href="../terms-disclaimer.html">Terms &amp; Disclaimer</a><br>© <span id="year">2026</span> UAE Daily Tools</p></div></div></footer>
 <script src="../assets/js/main.js"></script>
@@ -166,6 +168,7 @@ function tryExample(){
   el.addEventListener("input", calcLeave);
   el.addEventListener("change", calcLeave);
 });
+calcLeave();
 udtLoadRates(function(r){
   if (r) {
     AED_PKR = r.aed_to_pkr.default_rate;

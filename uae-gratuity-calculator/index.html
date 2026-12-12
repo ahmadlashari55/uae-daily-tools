@@ -32,11 +32,7 @@
 <h1>UAE Gratuity Calculator 2026: End-of-Service Pay in AED + PKR</h1>
 <p class="sub">Calculate your end-of-service gratuity — from your basic salary and service dates, under Article 51, in both AED and PKR.</p>
 <p class="trust-stamp">Source: <a href="https://u.ae/en/information-and-services/jobs/employment-in-the-private-sector/end-of-service-benefits" target="_blank" rel="noopener">Federal Decree-Law No. 33 of 2021, Article 51 (u.ae / MOHRE)</a> · Last checked: 6 Dec 2026 · Calculation version 1.0</p>
-<div class="answer-box">
-<p><b>Short answer:</b> Gratuity is payable after 1 year of service or more — <b>21 days'</b> basic salary per year for the first 5 years, then <b>30 days'</b> basic salary per year after that. Daily wage = basic salary ÷ 30.</p>
-<p><b>Example:</b> Basic AED 10,000, 6.5 years of service → <b>AED 50,014</b> (about <b>Rs 3,762,531</b>).</p>
-</div>
-
+<div class="calc-card">
 <label for="basic">Last monthly basic salary (AED): <span class="hint">Basic salary only — housing, transport and allowances are not included.</span></label>
 <input type="number" id="basic" value="10000" min="0" step="any">
 <label for="joinDate">Joining date:</label>
@@ -48,12 +44,18 @@
 <label for="unpaid">Unpaid leave days (total): <span class="hint">Leave without pay does not count as service.</span></label>
 <input type="number" id="unpaid" value="0" min="0" step="1">
 <div class="row"><button class="btn" onclick="calcGratuity()">Calculate Gratuity →</button><button class="btn btn-outline" onclick="tryExample()">Try Example</button></div>
-<div class="result" id="gratResult">Press Calculate — your result will appear here.</div>
+<div class="result" id="gratResult"><span class="big-num">AED 50,014</span><div class="sub-result">≈ Rs 3,762,531 <span class="small muted">(at Rs 75.23 per AED — SBP interbank reference, 11 Dec 2026)</span></div><table class="bill"><tbody><tr><th>Breakdown</th><th class="num">Value</th></tr><tr><td>Service days (total 2,373 − unpaid 0)</td><td class="num">2,373 days</td></tr><tr><td>Service years (days ÷ 365)</td><td class="num">6.50 years</td></tr><tr><td>Daily wage (basic ÷ 30)</td><td class="num">AED 333.33</td></tr><tr><td>First 5 years: 5.00 × 21 days</td><td class="num">105.00 days</td></tr><tr><td>After 5 years: 1.50 × 30 days</td><td class="num">45.04 days</td></tr><tr><td>Total entitlement days</td><td class="num">150.04 days</td></tr><tr><td>Gratuity before cap</td><td class="num">AED 50,013.70</td></tr><tr><td>Cap (2 years' basic salary)</td><td class="num">AED 240,000</td></tr><tr class="total-row"><td>Your gratuity</td><td class="num">AED 50,014</td></tr><tr><td>In PKR (Rs 75.23 / AED)</td><td class="num">Rs 3,762,531</td></tr></tbody></table><p style="margin-top:10px">Resignation — same entitlement as termination under the current law (no reduction).</p><p class="small muted">Daily wage uses basic ÷ 30 — the common convention; the law does not prescribe a divisor (Article 67 treats a month as 30 days and a year as 365 days). Payable within 14 days of the contract ending (Article 53). Estimate only.</p></div>
 <div class="row"><button class="btn btn-outline" onclick="udtCopy('gratResult')">📋 Copy Result</button><button class="btn btn-outline" onclick="udtShareWhatsApp('gratResult')">💬 WhatsApp Share</button><button class="btn btn-outline" onclick="udtPrint()">🖨️ Print</button></div>
 <p class="small muted">100% in your browser · No sign-up · No upload · Estimate only — the final settlement depends on MOHRE or your contract. Last checked 6 Dec 2026.</p>
+</div>
+<div class="answer-box">
+<p><b>Short answer:</b> Gratuity is payable after 1 year of service or more — <b>21 days'</b> basic salary per year for the first 5 years, then <b>30 days'</b> basic salary per year after that. Daily wage = basic salary ÷ 30.</p>
+<p><b>Example:</b> Basic AED 10,000, 6.5 years of service → <b>AED 50,014</b> (about <b>Rs 3,762,531</b>).</p>
+</div>
+
+
 </section>
 
-<div class="ad-slot">Ad space — ads will appear here only after the site has traffic (AdSense, applied later).</div>
 
 <section class="guide">
 <h2>How UAE Gratuity Works (Article 51)</h2>
@@ -102,13 +104,13 @@
 <p class="small muted">Estimate only, not legal advice. If your gratuity is late, short or refused, complain to MOHRE. Last checked 6 Dec 2026.</p>
 </section>
 
+<div class="tools-list"><a href="../gold-rate/">🪙 Dubai Gold Rate Today →</a><a href="../prayer-times-dubai/">🕌 Prayer Times Dubai →</a><a href="../index.html">🏠 All Tools →</a></div>
+
 <div class="feedback" data-feedback="gratuity">
 <p>Was this helpful?</p>
 <div class="fb-btns"><button class="btn btn-small" data-vote="yes">👍 Yes</button><button class="btn btn-small btn-outline" data-vote="no">👎 No</button></div>
 <p class="fb-thanks small" style="display:none"></p>
 </div>
-
-<div class="tools-list"><a href="../gold-rate/">🪙 Dubai Gold Rate Today →</a><a href="../prayer-times-dubai/">🕌 Prayer Times Dubai →</a><a href="../index.html">🏠 All Tools →</a></div>
 </main>
 <footer><div class="inner"><div><h3>UAE Daily Tools</h3><p>Free daily tools for UAE expats.</p></div><div><h3>Tools</h3><p><a href="../gold-rate/">Dubai Gold Rate</a><br><a href="../prayer-times-dubai/">Prayer Times Dubai</a><br><a href="./">Gratuity Calculator</a></p></div><div><h3>About</h3><p>Made by Muhammad Ahmad Raza, Rahim Yar Khan, Pakistan.<br>All processing happens in your browser. Estimate only, not legal advice. Last checked 6 Dec 2026.</p></div><div><h3>More</h3><p><a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../privacy-policy.html">Privacy Policy</a> · <a href="../terms-disclaimer.html">Terms &amp; Disclaimer</a><br>© <span id="year">2026</span> UAE Daily Tools</p></div></div></footer>
 <script src="../assets/js/main.js"></script>
@@ -189,6 +191,7 @@ function tryExample(){
   el.addEventListener("input", calcGratuity);
   el.addEventListener("change", calcGratuity);
 });
+calcGratuity();
 udtLoadRates(function(r){
   if (r) {
     AED_PKR = r.aed_to_pkr.default_rate;
