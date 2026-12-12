@@ -1,0 +1,47 @@
+# UAE Daily Tools
+
+> UAE Daily Tools is a free English-language collection of 15 browser-based calculators and daily utilities for people living and working in the United Arab Emirates, especially expatriates who also need results in Pakistani rupees. It covers Dubai gold rates, AED-to-PKR conversion, end-of-service benefits, visa costs, DEWA bills, VAT, fuel, Salik tolls, prayer times, Hijri dates, and Zakat.
+
+Calculations run in the browser without an account; the prayer-times page fetches public timings from the Aladhan API. Rate-based pages display their source and date and are updated regularly. Results are planning estimates, not legal, immigration, tax, or financial advice; official UAE authorities and service providers remain final.
+
+## Start Here
+
+- [UAE Daily Tools home](https://ahmadlashari55.github.io/uae-daily-tools/): Overview of all 15 free tools for UAE expatriates.
+- [About UAE Daily Tools](https://ahmadlashari55.github.io/uae-daily-tools/about.html): Background on the site, its purpose, and its maker.
+- [Contact](https://ahmadlashari55.github.io/uae-daily-tools/contact.html): Suggest a tool or report an incorrect rate or calculation.
+
+## Gold and Currency
+
+- [Dubai Gold Rate](https://ahmadlashari55.github.io/uae-daily-tools/gold-rate/): Shows dated Dubai gold rates by karat and calculates value by gram, 10 grams, and tola in AED and PKR.
+- [AED to PKR Converter](https://ahmadlashari55.github.io/uae-daily-tools/aed-to-pkr-converter/): Converts UAE dirhams to Pakistani rupees and back using dated reference rates shown on the page, with remittance context.
+- [100 AED to PKR](https://ahmadlashari55.github.io/uae-daily-tools/aed-to-pkr-converter/100-aed-to-pkr/): Converts 100 dirhams to rupees using the dated rates shown on the page.
+- [500 AED to PKR](https://ahmadlashari55.github.io/uae-daily-tools/aed-to-pkr-converter/500-aed-to-pkr/): Converts 500 dirhams to rupees using the dated rates shown on the page.
+- [1,000 AED to PKR](https://ahmadlashari55.github.io/uae-daily-tools/aed-to-pkr-converter/1000-aed-to-pkr/): Converts 1,000 dirhams to rupees using the dated rates shown on the page.
+- [5,000 AED to PKR](https://ahmadlashari55.github.io/uae-daily-tools/aed-to-pkr-converter/5000-aed-to-pkr/): Converts 5,000 dirhams to rupees using the dated rates shown on the page.
+
+## Work, Residence, and End of Service
+
+- [UAE Gratuity Calculator](https://ahmadlashari55.github.io/uae-daily-tools/uae-gratuity-calculator/): Estimates end-of-service gratuity under the UAE labour-law method explained on the page and shows the result in AED and PKR.
+- [UAE Final Settlement Calculator](https://ahmadlashari55.github.io/uae-daily-tools/final-settlement-calculator/): Combines unpaid salary, gratuity, leave, notice, ticket, and lawful deductions into an estimated final settlement.
+- [UAE Leave Salary Calculator](https://ahmadlashari55.github.io/uae-daily-tools/leave-salary-calculator/): Calculates annual-leave pay and leave encashment using the wage basis explained on the page.
+- [UAE Overtime Calculator](https://ahmadlashari55.github.io/uae-daily-tools/overtime-calculator/): Calculates daytime and night overtime pay from basic salary and overtime hours.
+- [UAE Visa Fee Calculator](https://ahmadlashari55.github.io/uae-daily-tools/uae-visa-fee-calculator/): Estimates employment, family, renewal, visit, and Green Residence visa costs, comparing ICP and GDRFA Dubai where relevant.
+- [UAE Overstay Fine Calculator](https://ahmadlashari55.github.io/uae-daily-tools/overstay-fine-calculator/): Estimates overstay fines by visa category and days, with grace-period guidance and authority differences flagged.
+
+## Bills, Tax, Fuel, and Tolls
+
+- [DEWA Bill Estimator](https://ahmadlashari55.github.io/uae-daily-tools/dewa-bill-estimator/): Estimates a Dubai electricity and water bill from consumption, slabs, surcharges, sewerage, housing fee, and VAT.
+- [UAE VAT Calculator](https://ahmadlashari55.github.io/uae-daily-tools/uae-vat-calculator/): Adds or removes UAE VAT from an amount and shows the net, tax, and gross values in AED and PKR.
+- [UAE Fuel Price Calculator](https://ahmadlashari55.github.io/uae-daily-tools/uae-fuel-price-calculator/): Calculates tank and trip fuel costs from the dated UAE fuel prices shown on the page.
+- [Salik Toll Calculator](https://ahmadlashari55.github.io/uae-daily-tools/salik-toll-calculator/): Estimates Dubai Salik toll costs by gate crossings, time band, day, and month.
+
+## Prayer, Calendar, and Zakat
+
+- [Prayer Times Dubai](https://ahmadlashari55.github.io/uae-daily-tools/prayer-times-dubai/): Shows Dubai Fajr, Dhuhr, Asr, Maghrib, and Isha times with the Hijri date and a next-prayer countdown.
+- [Hijri Date Converter](https://ahmadlashari55.github.io/uae-daily-tools/hijri-date-converter/): Converts between Gregorian and Hijri dates using the Umm al-Qura calendar and explains the possible one-day moon-sighting difference.
+- [Zakat Calculator](https://ahmadlashari55.github.io/uae-daily-tools/zakat-calculator/): Calculates 2.5% Zakat on cash, gold, silver, and business assets after debts, with nisab checks in AED and PKR.
+
+## Optional
+
+- [Privacy Policy](https://ahmadlashari55.github.io/uae-daily-tools/privacy-policy.html): Explains browser processing, uploads, and the prayer-times API exception.
+- [Terms and Disclaimer](https://ahmadlashari55.github.io/uae-daily-tools/terms-disclaimer.html): Explains that tools provide estimates only and are not legal or financial advice.
