@@ -28,6 +28,14 @@ Free daily tools for UAE expats — Dubai gold rate, prayer times, gratuity calc
 
 All planned tools are now live — nothing remains in the coming-next list. The AED→PKR converter also has four amount pages (100, 500, 1000 and 5000 AED to PKR).
 
+## Screenshots
+
+![UAE Daily Tools homepage](screenshots/homepage.png)
+
+![Gold Rate UAE](screenshots/gold-rate.png)
+
+![UAE Gratuity Calculator](screenshots/gratuity-calculator.png)
+
 ## Rates — how they are updated
 
 All rates live in one file: [`data/rates.json`](data/rates.json).
