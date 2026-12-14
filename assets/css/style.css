@@ -9,18 +9,20 @@ h1{font-size:28px}h2{font-size:22px}h3{font-size:18px}
 p{margin:0 0 14px}
 a{color:#0F766E;text-decoration:none}
 a:hover{text-decoration:underline}
+/* Accessibility: links inside prose need a non-colour cue (WCAG link-in-text-block) */
+p a:not(.btn),li a:not(.btn),.breadcrumb a{text-decoration:underline;text-underline-offset:2px}
 img{max-width:100%}
 table{border-collapse:collapse;width:100%}
-:focus-visible{outline:3px solid #D97706;outline-offset:2px}
+:focus-visible{outline:3px solid #B45309;outline-offset:2px}
 
 /* Header / nav */
 header{background:#fff;border-bottom:1px solid #e5e7eb;position:sticky;top:0;z-index:10}
 .nav{max-width:1100px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
-.logo{font-size:20px;font-weight:800;color:#1A2332;white-space:nowrap}
+.logo{font-size:20px;font-weight:800;color:#1A2332;white-space:nowrap;display:inline-block;padding:8px 0}
 .logo span{color:#0F766E}
 .logo:hover{text-decoration:none}
 .nav nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
-.nav nav a{padding:8px 12px;border-radius:8px;color:#4A5568;font-weight:600;font-size:15px}
+.nav nav a{padding:12px 14px;border-radius:8px;color:#4A5568;font-weight:600;font-size:15px;display:inline-block}
 .nav nav a:hover{background:#F7F8FA;text-decoration:none}
 .nav nav a.active{background:#F0FDF9;color:#0F766E}
 
@@ -43,7 +45,7 @@ main.narrow{max-width:760px}
 .rate-card .label{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:#4A5568}
 .rate-card .value{font-size:26px;font-weight:800;color:#1A2332;font-variant-numeric:tabular-nums}
 .rate-card .value .unit{font-size:15px;font-weight:600;color:#4A5568}
-.rate-card .gold{color:#D97706}
+.rate-card .gold{color:#B45309}
 .rate-card p{margin:4px 0 0;font-size:14px}
 
 /* Cards / grid */
@@ -56,14 +58,14 @@ main.narrow{max-width:760px}
 .card .tag.teal{background:#F0FDF9;color:#0F766E}
 .btn{display:inline-block;background:#0F766E;color:#fff;border:1px solid #0F766E;border-radius:8px;padding:12px 20px;font-weight:700;font-size:16px;cursor:pointer;font-family:inherit;text-align:center}
 .btn:hover{background:#0d5c55;text-decoration:none}
-.btn-small{padding:9px 14px;font-size:15px}
+.btn-small{padding:12px 16px;font-size:15px;min-height:44px}
 .btn-outline{background:#fff;color:#0F766E}
 .btn-outline:hover{background:#F0FDF9}
-.btn-amber{background:#D97706;border-color:#D97706}
-.btn-amber:hover{background:#b45309}
+.btn-amber{background:#B45309;border-color:#B45309}
+.btn-amber:hover{background:#92400E}
 .btn-block{width:100%}
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
-.chip{background:#F7F8FA;border:1px solid #e5e7eb;border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600;cursor:pointer;font-family:inherit;color:#1A2332}
+.chip{background:#F7F8FA;border:1px solid #e5e7eb;border-radius:999px;padding:11px 16px;font-size:14px;font-weight:600;cursor:pointer;font-family:inherit;color:#1A2332;min-height:44px}
 .chip.active{background:#0F766E;color:#fff;border-color:#0F766E}
 .count-line{font-size:14px;color:#4A5568}
 .tools-list{display:flex;flex-direction:column;gap:8px;margin:16px 0}
@@ -72,6 +74,7 @@ main.narrow{max-width:760px}
 
 /* Tool page */
 .breadcrumb{font-size:14px;margin:20px 0 8px}
+.breadcrumb a{display:inline-block;padding:8px 4px}
 .toolbox{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:20px;margin:16px 0 24px}
 .toolbox .sub{font-size:16px}
 .trust-stamp{display:inline-block;background:#F0FDF9;border:1px solid #99F6E4;color:#115e59;border-radius:8px;padding:6px 10px;font-size:12.5px;font-weight:600;margin:2px 0 14px}
@@ -85,15 +88,15 @@ main.narrow{max-width:760px}
 .chg-up{color:#15803D;font-weight:700}
 .trend-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:10px 0}
 .trend-stat{background:#F7F8FA;border:1px solid #E5E7EB;border-radius:10px;padding:10px}
-.trend-stat .ts-label{font-size:12px;color:#6b7280;text-transform:uppercase;letter-spacing:.04em}
+.trend-stat .ts-label{font-size:12px;color:#5B6472;text-transform:uppercase;letter-spacing:.04em}
 .trend-stat .ts-value{font-size:17px;font-weight:700;margin:2px 0}
-.trend-stat .ts-sub{font-size:12px;color:#6b7280}
+.trend-stat .ts-sub{font-size:12px;color:#5B6472}
 svg.trend-chart{width:100%;height:auto;display:block;background:#fff;border:1px solid #E5E7EB;border-radius:10px;margin:0 0 12px}
 @media(max-width:560px){.trend-stats{grid-template-columns:repeat(2,1fr)}}
 .chg-down{color:#B91C1C;font-weight:700}
-.chg-flat{color:#6b7280;font-weight:600}
+.chg-flat{color:#5B6472;font-weight:600}
 .amount-links{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
-.amount-links a{background:#F0FDF9;border:1px solid #99F6E4;border-radius:999px;padding:8px 14px;font-size:14px;font-weight:700;color:#0F766E}
+.amount-links a{background:#F0FDF9;border:1px solid #99F6E4;border-radius:999px;padding:11px 16px;font-size:14px;font-weight:700;color:#0F766E;display:inline-block}
 .amount-links a:hover{background:#CCFBF1;text-decoration:none}
 .answer-box{background:#FFFBEB;border:1px solid #FDE68A;border-left:4px solid #D97706;border-radius:8px;padding:14px 16px;margin:0 0 20px}
 .answer-box p{margin:0 0 6px}
@@ -123,15 +126,15 @@ table.bill tr.total-row td{font-weight:800;color:#1A2332;background:#F7F8FA}
   .big-num{font-size:28px}
 }
 .small{font-size:14px}
-.muted{color:#6b7280}
+.muted{color:#5B6472}
 .guide{margin:32px 0}
 .guide ol,.guide ul{padding-left:22px}
 .guide li{margin-bottom:8px}
 .faq{margin:32px 0}
 .faq details{background:#F7F8FA;border:1px solid #e5e7eb;border-radius:8px;padding:12px 16px;margin-bottom:10px}
-.faq summary{font-weight:700;color:#1A2332;cursor:pointer;font-size:16px}
+.faq summary{font-weight:700;color:#1A2332;cursor:pointer;font-size:16px;padding:8px 0}
 .faq details p{margin:10px 0 0}
-.ad-slot{border:1px dashed #cbd5e1;border-radius:12px;padding:16px;text-align:center;color:#6b7280;font-size:13px;margin:24px 0}
+.ad-slot{border:1px dashed #cbd5e1;border-radius:12px;padding:16px;text-align:center;color:#5B6472;font-size:13px;margin:24px 0}
 .feedback{background:#F7F8FA;border:1px solid #e5e7eb;border-radius:12px;padding:16px 20px;margin:24px 0;text-align:center}
 .feedback p{font-weight:700;color:#1A2332;margin-bottom:10px}
 .feedback button{margin:0 4px}
@@ -153,6 +156,7 @@ footer{background:#F7F8FA;border-top:1px solid #e5e7eb;margin-top:32px}
 footer .inner{max-width:1100px;margin:0 auto;padding:32px 16px;display:grid;grid-template-columns:1fr;gap:24px}
 footer h3{font-size:16px;margin-bottom:8px}
 footer p{font-size:14px;margin:0 0 6px}
+footer p a{display:inline-block;padding:7px 2px}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#1A2332;color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .2s;z-index:50}
 .toast.show{opacity:1}
 
