@@ -19,7 +19,7 @@
     "remittance_mid": 75.25,
     "remittance_date": "2026-12-06",
     "remittance_source": "remit.ae provider observations (UAE exchange houses, before fees)",
-    "next_publication_note": "SBP 11 Dec sheet published (M2M USD 276.2646); next sheet expected Monday, 14 Dec 2026 (weekend — no Saturday/Sunday sheet)."
+    "next_publication_note": "SBP 11 Dec sheet published (M2M USD 276.2646); the next sheet (14 Dec) is expected tonight, Monday 14 Dec 2026 at about 23:54 PKT, and will be picked up on Tuesday morning."
   },
   "base_url": "https://ahmadlashari55.github.io/uae-daily-tools/",
   "calculation_version": "1.0",
@@ -37,8 +37,8 @@
     "spot_source_url": "https://forexuro.com/gold-rate-today-uae",
     "tola_grams": 11.664,
     "type": "Dubai shop reference rate per gram — gold only. Excludes making charges and 5% VAT.",
-    "updated": "2026-12-13T04:00:00+04:00",
-    "updated_label": "13 Dec 2026, 04:00 GST",
+    "updated": "2026-12-14T04:00:00+04:00",
+    "updated_label": "14 Dec 2026, 04:00 GST",
     "vat_note": "In the UAE, 5% VAT applies to making charges on jewellery, not to the gold value itself.",
     "vat_percent": 5
   },
@@ -199,36 +199,36 @@
     "nisab_gold_grams": 85,
     "nisab_silver_grams": 595,
     "gold_nisab_aed": 38228.75,
-    "gold_nisab_note": "85 × AED 449.75/g (site gold rate, Dubai shop reference, 13 Dec 2026)",
-    "silver_price_per_gram_aed": 5.17,
-    "silver_nisab_aed": 3076.15,
-    "silver_price_note": "MeltValue fine silver 999, updated 13 Dec 2026, 6:41 AM GST — indicative market price. Editable on the page.",
+    "gold_nisab_note": "85 × AED 449.75/g (site gold rate, Dubai shop reference, 14 Dec 2026)",
+    "silver_price_per_gram_aed": 5.13,
+    "silver_nisab_aed": 3052.35,
+    "silver_price_note": "MeltValue fine silver 999, updated 14 Dec 2026, 7:34 AM GST — indicative market price. Editable on the page.",
     "nisab_default": "gold",
     "nisab_note": "Scholars differ on gold vs silver nisab; page defaults to gold per UAE Awqaf and lets the user switch.",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "source": "UAE Awqaf Services Guide 2026 + Al Jazeera zakat explainer 26 Feb 2026",
     "source_url": "https://awqaf.gov.ae/assets/servicesguide/ServicesGuide-EN.pdf"
   },
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-14",
   "prayer_fallback": {
     "api": "https://api.aladhan.com/v1/timingsByCity",
     "city": "Dubai",
     "country": "United Arab Emirates",
-    "date": "2026-12-13",
-    "date_label": "Sunday, 13 December 2026",
-    "hijri": "4 Rajab 1448",
+    "date": "2026-12-14",
+    "date_label": "Monday, 14 December 2026",
+    "hijri": "5 Rajab 1448",
     "method": "Aladhan method 4 (Umm Al-Qura University, Makkah)",
     "method_id": 4,
-    "note": "Fallback times for 13 Dec 2026, fetched live from the Aladhan API on 13 Dec 2026. Shown only if the live API cannot be reached. Official UAE prayer times are published by the General Authority of Islamic Affairs (Awqaf); times can differ by a few minutes by mosque and emirate.",
+    "note": "Fallback times for 14 Dec 2026 (Umm Al-Qura parameters), checked 14 Dec 2026 against the Aladhan calendar and a published Umm al-Qura timetable — the Aladhan API returned 403 to our fetcher at update time. Shown only if the live API cannot be reached. Official UAE prayer times are published by the General Authority of Islamic Affairs (Awqaf); times can differ by a few minutes by mosque and emirate.",
     "times": {
       "Asr": "15:11",
       "Dhuhr": "12:13",
-      "Fajr": "05:31",
-      "Imsak": "05:21",
-      "Isha": "19:00",
-      "Maghrib": "17:30",
-      "Sunrise": "06:55",
-      "Sunset": "17:30"
+      "Fajr": "05:32",
+      "Imsak": "05:22",
+      "Isha": "19:01",
+      "Maghrib": "17:31",
+      "Sunrise": "06:56",
+      "Sunset": "17:31"
     }
   },
   "site": "UAE Daily Tools",
@@ -239,7 +239,8 @@
       {"date": "2026-12-09", "label": "9 Dec 2026", "24K": 454.00},
       {"date": "2026-12-11", "label": "11 Dec 2026", "24K": 441.75, "22K": 409.00, "21K": 392.25, "18K": 336.25},
       {"date": "2026-12-12", "label": "12 Dec 2026", "24K": 448.75, "22K": 415.50, "21K": 398.25, "18K": 341.50},
-      {"date": "2026-12-13", "label": "13 Dec 2026", "24K": 449.75, "22K": 416.25, "21K": 399.25, "18K": 342.25}
+      {"date": "2026-12-13", "label": "13 Dec 2026", "24K": 449.75, "22K": 416.25, "21K": 399.25, "18K": 342.25},
+      {"date": "2026-12-14", "label": "14 Dec 2026", "24K": 449.75, "22K": 416.25, "21K": 399.25, "18K": 342.25}
     ],
     "gold_note": "Dubai shop reference rate per gram, morning fixing (Dubai City of Gold, via Al Romaizan), recorded from our daily checks. 10 Dec 2026 was not recorded on this basis.",
     "aed_to_pkr": [
