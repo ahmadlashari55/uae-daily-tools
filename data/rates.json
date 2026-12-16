@@ -39,7 +39,7 @@
     "type": "Dubai shop reference rate per gram — gold only. Excludes making charges and 5% VAT.",
     "updated": "2026-12-16T08:00:00+04:00",
     "updated_label": "16 Dec 2026, 08:00 GST",
-    "vat_note": "In the UAE, 5% VAT applies to making charges on jewellery, not to the gold value itself.",
+    "vat_note": "In the UAE, 5% VAT applies to the full price of gold jewellery (gold value + making charges). Investment gold of 99%+ purity in bullion form is zero-rated (0%).",
     "vat_percent": 5
   },
   "dewa": {
