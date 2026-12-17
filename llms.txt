@@ -17,7 +17,9 @@ Calculations run in the browser without an account; the prayer-times page fetche
 - [100 AED to PKR](https://ahmadlashari55.github.io/uae-daily-tools/aed-to-pkr-converter/100-aed-to-pkr/): Converts 100 dirhams to rupees using the dated rates shown on the page.
 - [500 AED to PKR](https://ahmadlashari55.github.io/uae-daily-tools/aed-to-pkr-converter/500-aed-to-pkr/): Converts 500 dirhams to rupees using the dated rates shown on the page.
 - [1,000 AED to PKR](https://ahmadlashari55.github.io/uae-daily-tools/aed-to-pkr-converter/1000-aed-to-pkr/): Converts 1,000 dirhams to rupees using the dated rates shown on the page.
+- [4,500 AED to PKR](https://ahmadlashari55.github.io/uae-daily-tools/aed-to-pkr-converter/4500-aed-to-pkr/): Converts 4,500 dirhams to rupees using the dated rates shown on the page.
 - [5,000 AED to PKR](https://ahmadlashari55.github.io/uae-daily-tools/aed-to-pkr-converter/5000-aed-to-pkr/): Converts 5,000 dirhams to rupees using the dated rates shown on the page.
+- [7,500 AED to PKR](https://ahmadlashari55.github.io/uae-daily-tools/aed-to-pkr-converter/7500-aed-to-pkr/): Converts 7,500 dirhams to rupees using the dated rates shown on the page.
 
 ## Work, Residence, and End of Service
 

@@ -3,32 +3,32 @@
     "default_rate": 75.21,
     "default_rate_note": "SBP interbank reference rate — used for all PKR results on this site.",
     "interbank": 75.21,
-    "interbank_date": "2026-12-15",
+    "interbank_date": "2026-12-16",
     "interbank_source": "State Bank of Pakistan (interbank closing rate)",
     "nbp_date": "2026-12-15",
     "nbp_source": "National Bank of Pakistan rate sheet (TT, up to USD 5,000)",
     "nbp_tt_buying": 75.19,
     "nbp_tt_selling": 75.33,
-    "open_market_buying": 75.97,
-    "open_market_date": "2026-12-15",
-    "open_market_selling": 76.57,
+    "open_market_buying": 76.05,
+    "open_market_date": "2026-12-16",
+    "open_market_selling": 76.64,
     "open_market_source": "Open market, Exchange Companies Association of Pakistan (ECAP) close",
-    "interbank_date_label": "15 Dec 2026",
+    "interbank_date_label": "16 Dec 2026",
     "remittance_low": 75.24,
     "remittance_high": 75.27,
     "remittance_mid": 75.25,
     "remittance_date": "2026-12-06",
     "remittance_source": "remit.ae provider observations (UAE exchange houses, before fees)",
-    "next_publication_note": "SBP 15 Dec sheet published (M2M USD 276.2221); the next sheet (16 Dec) is expected tonight, Wednesday 16 Dec 2026 at about 23:54 PKT, and will be picked up on Thursday morning."
+    "next_publication_note": "SBP 16 Dec sheet published (M2M USD 276.2131; AED 75.2061); the next sheet (17 Dec) is expected tonight, Thursday 17 Dec 2026 at about 23:54 PKT, and will be picked up on Friday morning."
   },
   "base_url": "https://ahmadlashari55.github.io/uae-daily-tools/",
   "calculation_version": "1.0",
   "gold": {
     "aed_per_gram": {
-      "18K": 336.75,
-      "21K": 393.0,
-      "22K": 409.75,
-      "24K": 442.5
+      "24K": 443.0,
+      "22K": 410.0,
+      "21K": 393.25,
+      "18K": 337.0
     },
     "source": "Dubai City of Gold, via Al Romaizan",
     "source_url": "https://alromaizan.com/gold-rates",
@@ -37,37 +37,72 @@
     "spot_source_url": "https://forexuro.com/gold-rate-today-uae",
     "tola_grams": 11.664,
     "type": "Dubai shop reference rate per gram — gold only. Excludes making charges and 5% VAT.",
-    "updated": "2026-12-16T08:00:00+04:00",
-    "updated_label": "16 Dec 2026, 08:00 GST",
+    "updated": "2026-12-17T04:00:00+04:00",
+    "updated_label": "17 Dec 2026, 04:00 GST",
     "vat_note": "In the UAE, 5% VAT applies to the full price of gold jewellery (gold value + making charges). Investment gold of 99%+ purity in bullion form is zero-rated (0%).",
     "vat_percent": 5
   },
   "dewa": {
     "electricity_slabs": [
-      {"up_to_kwh": 2000, "fils_per_kwh": 23, "name": "Green"},
-      {"up_to_kwh": 4000, "fils_per_kwh": 28, "name": "Yellow"},
-      {"up_to_kwh": 6000, "fils_per_kwh": 32, "name": "Orange"},
-      {"up_to_kwh": null, "fils_per_kwh": 38, "name": "Red"}
+      {
+        "up_to_kwh": 2000,
+        "fils_per_kwh": 23,
+        "name": "Green"
+      },
+      {
+        "up_to_kwh": 4000,
+        "fils_per_kwh": 28,
+        "name": "Yellow"
+      },
+      {
+        "up_to_kwh": 6000,
+        "fils_per_kwh": 32,
+        "name": "Orange"
+      },
+      {
+        "up_to_kwh": null,
+        "fils_per_kwh": 38,
+        "name": "Red"
+      }
     ],
     "water_slabs": [
-      {"up_to_m3": 27, "aed_per_m3": 7.70, "fils_per_gallon": 3.5},
-      {"up_to_m3": 54, "aed_per_m3": 8.80, "fils_per_gallon": 4.0},
-      {"up_to_m3": null, "aed_per_m3": 10.12, "fils_per_gallon": 4.6}
+      {
+        "up_to_m3": 27,
+        "aed_per_m3": 7.7,
+        "fils_per_gallon": 3.5
+      },
+      {
+        "up_to_m3": 54,
+        "aed_per_m3": 8.8,
+        "fils_per_gallon": 4.0
+      },
+      {
+        "up_to_m3": null,
+        "aed_per_m3": 10.12,
+        "fils_per_gallon": 4.6
+      }
     ],
     "gallon_per_m3": 219.969,
     "fuel_surcharge": {
       "electricity_fils_per_kwh": 6,
-      "water_aed_per_m3": 1.10,
+      "water_aed_per_m3": 1.1,
       "month": "December 2026",
       "note": "Set monthly by DEWA. Dec 2026 value single-sourced (mustahaqati.org read DEWA page 2 Dec 2026); Oct and Nov 2026 were identical — editable on the page."
     },
     "meter_charges": {
-      "electricity": {"Type 1": 5, "Type 2": 6, "Type 3": 35},
-      "water": {"Type 1": 5, "Type 2": 7}
+      "electricity": {
+        "Type 1": 5,
+        "Type 2": 6,
+        "Type 3": 35
+      },
+      "water": {
+        "Type 1": 5,
+        "Type 2": 7
+      }
     },
     "knowledge_dirham": 10,
     "innovation_dirham": 10,
-    "sewerage_aed_per_m3": 4.40,
+    "sewerage_aed_per_m3": 4.4,
     "sewerage_note": "2.0 fils per imperial gallon in 2026 (Dubai Municipality, collected via DEWA bill); rises to 2.8 fils/gal from 1 Jan 2027. Applies only where connected to the public sewerage network; UAE nationals exempt.",
     "housing_fee_percent_annual_rent": 5,
     "housing_fee_note": "Dubai Municipality fee (NOT a DEWA charge), collected via the DEWA bill. 5% of annual rent, split into 12 monthly instalments.",
@@ -98,17 +133,44 @@
       "visit_multiple_60d": 525
     },
     "green": {
-      "icp": {"application": 100, "issuance_per_year": 100, "smart": 100, "entry_visa": 300},
-      "gdrfa": {"permit_base": 200, "per_year_over_2": 100, "knowledge": 10, "innovation": 10, "delivery": 20, "inside_country": 500, "entry_permit": 210}
+      "icp": {
+        "application": 100,
+        "issuance_per_year": 100,
+        "smart": 100,
+        "entry_visa": 300
+      },
+      "gdrfa": {
+        "permit_base": 200,
+        "per_year_over_2": 100,
+        "knowledge": 10,
+        "innovation": 10,
+        "delivery": 20,
+        "inside_country": 500,
+        "entry_permit": 210
+      }
     },
     "emirates_id_per_year": 100,
     "emirates_id_smart_fee": 100,
     "emirates_id_urgent_extra": 150,
-    "medical_dubai": {"standard": 270, "premium": 700, "vip": 1020, "smart_salem": 700},
+    "medical_dubai": {
+      "standard": 270,
+      "premium": 700,
+      "vip": 1020,
+      "smart_salem": 700
+    },
     "medical_other_emirates_note": "Roughly AED 250–320 (SEHA/EHS) — range, not a single official figure.",
     "work_permit_application": 50,
-    "work_permit_issuance": {"category_1": 250, "category_2": 1200, "category_3": 3450},
-    "insurance_estimates": {"mohre_basic_northern": 320, "dubai_basic_mid": 650, "dubai_basic_range": "550–750", "abu_dhabi_basic": 750},
+    "work_permit_issuance": {
+      "category_1": 250,
+      "category_2": 1200,
+      "category_3": 3450
+    },
+    "insurance_estimates": {
+      "mohre_basic_northern": 320,
+      "dubai_basic_mid": 650,
+      "dubai_basic_range": "550–750",
+      "abu_dhabi_basic": 750
+    },
     "overstay_fine_per_day": 50,
     "last_checked": "2026-12-06",
     "sources": {
@@ -138,9 +200,21 @@
     "law": "Federal Decree-Law No. 8 of 2017, Article 3",
     "since": "2018-01-01",
     "zero_rated_article": 45,
-    "zero_rated": ["Exports outside GCC implementing states", "International transport", "Investment-grade precious metals (99%+)", "First supply of a new residential building within 3 years of completion", "Designated education and healthcare services", "Crude oil and natural gas"],
+    "zero_rated": [
+      "Exports outside GCC implementing states",
+      "International transport",
+      "Investment-grade precious metals (99%+)",
+      "First supply of a new residential building within 3 years of completion",
+      "Designated education and healthcare services",
+      "Crude oil and natural gas"
+    ],
     "exempt_article": 46,
-    "exempt": ["Specified (margin-based) financial services", "Residential buildings after first supply", "Bare land", "Local passenger transport"],
+    "exempt": [
+      "Specified (margin-based) financial services",
+      "Residential buildings after first supply",
+      "Bare land",
+      "Local passenger transport"
+    ],
     "registration_mandatory_aed": 375000,
     "registration_voluntary_aed": 187500,
     "last_checked": "2026-12-06",
@@ -173,11 +247,11 @@
     "note": "MoEI publishes no dedicated per-month fuel-price page URL; the announcement is carried via WAM/news outlets. Prices are the same at every station in all 7 emirates."
   },
   "salik": {
-    "peak_aed": 6.30,
+    "peak_aed": 6.3,
     "peak_hours": "Mon–Sat 6–10am and 4–8pm",
-    "off_peak_aed": 4.20,
+    "off_peak_aed": 4.2,
     "off_peak_hours": "10am–4pm and 8pm–1am",
-    "sunday_aed": 4.20,
+    "sunday_aed": 4.2,
     "sunday_hours": "Sunday 6am–1am flat",
     "free_hours": "1–6am daily",
     "includes_vat_percent": 5,
@@ -186,9 +260,25 @@
     "ramadan_peak_hours": "9am–5pm",
     "ramadan_off_peak_hours": "7–9am and 5pm–2am",
     "ramadan_free_hours": "2–7am",
-    "gates": ["Al Barsha (Sheikh Zayed Road)", "Al Safa North (Sheikh Zayed Road)", "Al Safa South (Sheikh Zayed Road)", "Jebel Ali (Sheikh Zayed Road)", "Business Bay Crossing (Al Khail Road)", "Al Garhoud Bridge (Sheikh Rashid Road)", "Al Maktoum Bridge (Umm Hurair Road)", "Al Mamzar North (Al Ittihad Road)", "Al Mamzar South (Al Ittihad Road)", "Airport Tunnel (Beirut Street)"],
+    "gates": [
+      "Al Barsha (Sheikh Zayed Road)",
+      "Al Safa North (Sheikh Zayed Road)",
+      "Al Safa South (Sheikh Zayed Road)",
+      "Jebel Ali (Sheikh Zayed Road)",
+      "Business Bay Crossing (Al Khail Road)",
+      "Al Garhoud Bridge (Sheikh Rashid Road)",
+      "Al Maktoum Bridge (Umm Hurair Road)",
+      "Al Mamzar North (Al Ittihad Road)",
+      "Al Mamzar South (Al Ittihad Road)",
+      "Airport Tunnel (Beirut Street)"
+    ],
     "pair_rule": "Al Safa North+South (and Al Mamzar North+South) passed in one direction within one hour = charged once.",
-    "fines": {"insufficient_balance": 50, "unregistered_plate_first": 100, "unregistered_plate_second": 200, "unregistered_plate_after": 400},
+    "fines": {
+      "insufficient_balance": 50,
+      "unregistered_plate_first": 100,
+      "unregistered_plate_second": 200,
+      "unregistered_plate_after": 400
+    },
     "last_checked": "2026-12-06",
     "source": "Dubai Government portal (dubai.ae) + Gulf News 22 May 2026",
     "source_url": "https://www.dubai.ae/living/driving-transportation/road-toll-in-dubai-salik",
@@ -198,61 +288,158 @@
     "rate_percent": 2.5,
     "nisab_gold_grams": 85,
     "nisab_silver_grams": 595,
-    "gold_nisab_aed": 37612.5,
-    "gold_nisab_note": "85 × AED 442.50/g (site gold rate, Dubai shop reference, 16 Dec 2026)",
-    "silver_price_per_gram_aed": 5.03,
-    "silver_nisab_aed": 2992.85,
-    "silver_price_note": "MeltValue fine silver 999, updated 16 Dec 2026, 7:52 AM GST — indicative market price. Editable on the page.",
+    "gold_nisab_aed": 37655.0,
+    "gold_nisab_note": "85 × AED 443.00/g (site gold rate, Dubai shop reference, 17 Dec 2026)",
+    "silver_price_per_gram_aed": 5.07,
+    "silver_nisab_aed": 3016.65,
+    "silver_price_note": "MeltValue fine silver 999, updated 17 Dec 2026 — indicative market price. Editable on the page.",
     "nisab_default": "gold",
     "nisab_note": "Scholars differ on gold vs silver nisab; page defaults to gold per UAE Awqaf and lets the user switch.",
-    "last_checked": "2026-12-16",
+    "last_checked": "2026-12-17",
     "source": "UAE Awqaf Services Guide 2026 + Al Jazeera zakat explainer 26 Feb 2026",
     "source_url": "https://awqaf.gov.ae/assets/servicesguide/ServicesGuide-EN.pdf"
   },
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-17",
   "prayer_fallback": {
     "api": "https://api.aladhan.com/v1/timingsByCity",
     "city": "Dubai",
     "country": "United Arab Emirates",
-    "date": "2026-12-16",
-    "date_label": "Wednesday, 16 December 2026",
-    "hijri": "7 Rajab 1448",
+    "date": "2026-12-17",
+    "date_label": "Thursday, 17 December 2026",
+    "hijri": "8 Rajab 1448",
     "method": "Aladhan method 4 (Umm Al-Qura University, Makkah)",
     "method_id": 4,
-    "note": "Fallback times for 16 Dec 2026 (Umm Al-Qura parameters), verified 16 Dec 2026 directly against the Aladhan API (method 4, Umm Al-Qura University, Makkah) for Dubai. Shown only if the live API cannot be reached. Official UAE prayer times are published by the General Authority of Islamic Affairs (Awqaf); times can differ by a few minutes by mosque and emirate.",
+    "note": "Fallback times for 17 Dec 2026 (Umm Al-Qura parameters), verified 17 Dec 2026 directly against the Aladhan API (method 4, Umm Al-Qura University, Makkah) for Dubai. Shown only if the live API cannot be reached. Official UAE prayer times are published by the General Authority of Islamic Affairs (Awqaf); times can differ by a few minutes by mosque and emirate.",
     "times": {
       "Asr": "15:12",
-      "Dhuhr": "12:14",
-      "Fajr": "05:33",
-      "Imsak": "05:23",
+      "Dhuhr": "12:15",
+      "Fajr": "05:34",
+      "Imsak": "05:24",
       "Isha": "19:02",
       "Maghrib": "17:32",
-      "Sunrise": "06:57",
+      "Sunrise": "06:58",
       "Sunset": "17:32"
     }
   },
   "site": "UAE Daily Tools",
   "history": {
     "gold": [
-      {"date": "2026-12-07", "label": "7 Dec 2026", "24K": 453.75},
-      {"date": "2026-12-08", "label": "8 Dec 2026", "24K": 456.50},
-      {"date": "2026-12-09", "label": "9 Dec 2026", "24K": 454.00},
-      {"date": "2026-12-11", "label": "11 Dec 2026", "24K": 441.75, "22K": 409.00, "21K": 392.25, "18K": 336.25},
-      {"date": "2026-12-12", "label": "12 Dec 2026", "24K": 448.75, "22K": 415.50, "21K": 398.25, "18K": 341.50},
-      {"date": "2026-12-13", "label": "13 Dec 2026", "24K": 449.75, "22K": 416.25, "21K": 399.25, "18K": 342.25},
-      {"date": "2026-12-14", "label": "14 Dec 2026", "24K": 449.75, "22K": 416.25, "21K": 399.25, "18K": 342.25},
-      {"date": "2026-12-15", "label": "15 Dec 2026", "24K": 443.00, "22K": 410.00, "21K": 393.25, "18K": 337.00},
-      {"date": "2026-12-16", "label": "16 Dec 2026", "24K": 442.50, "22K": 409.75, "21K": 393.00, "18K": 336.75, "note": "08:00 GST fixing"}
+      {
+        "date": "2026-12-07",
+        "label": "7 Dec 2026",
+        "24K": 453.75
+      },
+      {
+        "date": "2026-12-08",
+        "label": "8 Dec 2026",
+        "24K": 456.5
+      },
+      {
+        "date": "2026-12-09",
+        "label": "9 Dec 2026",
+        "24K": 454.0
+      },
+      {
+        "date": "2026-12-11",
+        "label": "11 Dec 2026",
+        "24K": 441.75,
+        "22K": 409.0,
+        "21K": 392.25,
+        "18K": 336.25
+      },
+      {
+        "date": "2026-12-12",
+        "label": "12 Dec 2026",
+        "24K": 448.75,
+        "22K": 415.5,
+        "21K": 398.25,
+        "18K": 341.5
+      },
+      {
+        "date": "2026-12-13",
+        "label": "13 Dec 2026",
+        "24K": 449.75,
+        "22K": 416.25,
+        "21K": 399.25,
+        "18K": 342.25
+      },
+      {
+        "date": "2026-12-14",
+        "label": "14 Dec 2026",
+        "24K": 449.75,
+        "22K": 416.25,
+        "21K": 399.25,
+        "18K": 342.25
+      },
+      {
+        "date": "2026-12-15",
+        "label": "15 Dec 2026",
+        "24K": 443.0,
+        "22K": 410.0,
+        "21K": 393.25,
+        "18K": 337.0
+      },
+      {
+        "date": "2026-12-16",
+        "label": "16 Dec 2026",
+        "24K": 442.5,
+        "22K": 409.75,
+        "21K": 393.0,
+        "18K": 336.75,
+        "note": "08:00 GST fixing"
+      },
+      {
+        "date": "2026-12-17",
+        "label": "17 Dec 2026",
+        "24K": 443.0,
+        "22K": 410.0,
+        "21K": 393.25,
+        "18K": 337.0,
+        "note": "04:00 GST fixing"
+      }
     ],
-    "gold_note": "Dubai shop reference rate per gram, morning fixing (Dubai City of Gold, via Al Romaizan), recorded from our daily checks. The 16 Dec 2026 entry uses the 08:00 GST fixing. 10 Dec 2026 was not recorded on this basis.",
+    "gold_note": "Dubai shop reference rate per gram, morning fixing (Dubai City of Gold, via Al Romaizan), recorded from our daily checks. The 17 Dec 2026 entry uses the 04:00 GST fixing. 10 Dec 2026 was not recorded on this basis.",
     "aed_to_pkr": [
-      {"date": "2026-12-04", "label": "4 Dec 2026", "rate": 75.25},
-      {"date": "2026-12-07", "label": "7 Dec 2026", "rate": 75.24},
-      {"date": "2026-12-08", "label": "8 Dec 2026", "rate": 75.24},
-      {"date": "2026-12-10", "label": "10 Dec 2026", "rate": 75.23},
-      {"date": "2026-12-11", "label": "11 Dec 2026", "rate": 75.23},
-      {"date": "2026-12-14", "label": "14 Dec 2026", "rate": 75.22},
-      {"date": "2026-12-15", "label": "15 Dec 2026", "rate": 75.21}
+      {
+        "date": "2026-12-04",
+        "label": "4 Dec 2026",
+        "rate": 75.25
+      },
+      {
+        "date": "2026-12-07",
+        "label": "7 Dec 2026",
+        "rate": 75.24
+      },
+      {
+        "date": "2026-12-08",
+        "label": "8 Dec 2026",
+        "rate": 75.24
+      },
+      {
+        "date": "2026-12-10",
+        "label": "10 Dec 2026",
+        "rate": 75.23
+      },
+      {
+        "date": "2026-12-11",
+        "label": "11 Dec 2026",
+        "rate": 75.23
+      },
+      {
+        "date": "2026-12-14",
+        "label": "14 Dec 2026",
+        "rate": 75.22
+      },
+      {
+        "date": "2026-12-15",
+        "label": "15 Dec 2026",
+        "rate": 75.21
+      },
+      {
+        "date": "2026-12-16",
+        "label": "16 Dec 2026",
+        "rate": 75.21
+      }
     ],
     "aed_note": "SBP interbank reference rate by SBP sheet date, recorded from our daily checks.",
     "note": "Recorded from our daily checks; gaps mean no check that day."
