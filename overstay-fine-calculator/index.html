@@ -48,13 +48,13 @@
 <label for="departDate">Departure date (or today, if you are still here):</label>
 <input type="date" id="departDate" value="2026-12-15">
 <div class="row"><button class="btn" onclick="calcOverstay()">Calculate Fine →</button><button class="btn btn-outline" onclick="tryExample()">Try Example</button></div>
-<div class="result" id="overResult"><span class="big-num">AED 700</span><div class="sub-result">≈ Rs 52,640 <span class="small muted">(at Rs 75.2 per AED — SBP interbank reference, 21 Dec 2026)</span></div><table class="bill"><tbody><tr><th>Breakdown</th><th class="num">Value</th></tr><tr><td>Visa type</td><td class="num">Visit / tourist visa — no grace period</td></tr><tr><td>Last permitted day</td><td class="num">1 Dec 2026</td></tr><tr><td>Grace period</td><td class="num">0 days (ends 1 Dec 2026)</td></tr><tr><td>Days past grace period</td><td class="num">14 days</td></tr><tr><td>Fine per day</td><td class="num">AED 50</td></tr><tr class="total-row"><td>Your overstay fine (14 × AED 50)</td><td class="num">AED 700</td></tr><tr><td>In PKR (Rs 75.2 / AED)</td><td class="num">Rs 52,640</td></tr></tbody></table><p style="margin-top:10px">The fine keeps running at AED 50 a day until you leave, extend or change status.</p><p class="small muted">Estimate only — the amount on your ICP or GDRFA file is the amount you must pay. Check and pay through GDRFA Dubai (Dubai visas) or ICP Smart Services (other emirates).</p></div>
+<div class="result" id="overResult"><span class="big-num">AED 700</span><div class="sub-result">≈ Rs 52,633 <span class="small muted">(at Rs 75.19 per AED — SBP interbank reference, 22 Dec 2026)</span></div><table class="bill"><tbody><tr><th>Breakdown</th><th class="num">Value</th></tr><tr><td>Visa type</td><td class="num">Visit / tourist visa — no grace period</td></tr><tr><td>Last permitted day</td><td class="num">1 Dec 2026</td></tr><tr><td>Grace period</td><td class="num">0 days (ends 1 Dec 2026)</td></tr><tr><td>Days past grace period</td><td class="num">14 days</td></tr><tr><td>Fine per day</td><td class="num">AED 50</td></tr><tr class="total-row"><td>Your overstay fine (14 × AED 50)</td><td class="num">AED 700</td></tr><tr><td>In PKR (Rs 75.19 / AED)</td><td class="num">Rs 52,633</td></tr></tbody></table><p style="margin-top:10px">The fine keeps running at AED 50 a day until you leave, extend or change status.</p><p class="small muted">Estimate only — the amount on your ICP or GDRFA file is the amount you must pay. Check and pay through GDRFA Dubai (Dubai visas) or ICP Smart Services (other emirates).</p></div>
 <div class="row"><button class="btn btn-outline" onclick="udtCopy('overResult')">📋 Copy Result</button><button class="btn btn-outline" onclick="udtShareWhatsApp('overResult')">💬 WhatsApp Share</button><button class="btn btn-outline" onclick="udtPrint()">🖨️ Print</button></div>
 <p class="small muted">100% in your browser · No sign-up · No upload · Estimate only — the amount on your ICP or GDRFA file is the amount you must pay. Last checked 7 Dec 2026.</p>
 </div>
 <div class="answer-box">
 <p><b>Short answer:</b> The overstay fine is a flat <b>AED 50 per day</b> for every visa type. Visit and tourist visas have <b>no grace period</b> — the fine starts the day after your permitted stay ends. Residence permits get a grace period first (<b>30 to 180 days</b>, by category).</p>
-<p><b>Example:</b> Visit visa, permitted stay ends 1 Dec 2026, leaving 15 Dec 2026 → 14 days × AED 50 = <b>AED 700</b> (about <b>Rs 52,640</b>).</p>
+<p><b>Example:</b> Visit visa, permitted stay ends 1 Dec 2026, leaving 15 Dec 2026 → 14 days × AED 50 = <b>AED 700</b> (about <b>Rs 52,633</b>).</p>
 </div>
 
 
@@ -73,9 +73,9 @@
 <li><b>Unpaid fines follow you.</b> Unpaid fines can block future entry, and GDRFA Dubai says a departure permit is only issued after fines are settled.</li>
 </ol>
 <h2>Worked Example 1 — Visit Visa, 14 Days Over</h2>
-<p>Visit visa, permitted stay ends 1 Dec 2026, leaving 15 Dec 2026. Grace period: <b>0 days</b> (visit visa). Overstay days: 15 Dec − 1 Dec = <b>14 days</b>. Fine: 14 × AED 50 = <b>AED 700</b>. In PKR at Rs 75.20 per AED (SBP interbank, 21 Dec 2026): 700 × 75.20 = <b>Rs 52,640</b>. Press "Try Example" above — the calculator shows exactly these numbers. Note: this overstay is under 30 days, so no exit permit is needed.</p>
+<p>Visit visa, permitted stay ends 1 Dec 2026, leaving 15 Dec 2026. Grace period: <b>0 days</b> (visit visa). Overstay days: 15 Dec − 1 Dec = <b>14 days</b>. Fine: 14 × AED 50 = <b>AED 700</b>. In PKR at Rs 75.19 per AED (SBP interbank, 22 Dec 2026): 700 × 75.19 = <b>Rs 52,633</b>. Press "Try Example" above — the calculator shows exactly these numbers. Note: this overstay is under 30 days, so no exit permit is needed.</p>
 <h2>Worked Example 2 — Residence Cancelled, 60-Day Grace, 15 Days Over</h2>
-<p>Residence permit cancelled 1 Oct 2026, GDRFA Dubai grace period <b>60 days</b> — grace ends 30 Nov 2026. Leaving 15 Dec 2026. Overstay days: 15 Dec − 30 Nov = <b>15 days</b>. Fine: 15 × AED 50 = <b>AED 750</b>. In PKR: 750 × 75.20 = <b>Rs 56,400</b>. (An exit permit is not needed here either — the overstay is 15 days, under 30.)</p>
+<p>Residence permit cancelled 1 Oct 2026, GDRFA Dubai grace period <b>60 days</b> — grace ends 30 Nov 2026. Leaving 15 Dec 2026. Overstay days: 15 Dec − 30 Nov = <b>15 days</b>. Fine: 15 × AED 50 = <b>AED 750</b>. In PKR: 750 × 75.19 = <b>Rs 56,393</b>. (An exit permit is not needed here either — the overstay is 15 days, under 30.)</p>
 <h2>What This Calculator Does NOT Cover</h2>
 <ul>
 <li><b>Your exact deadline.</b> Grace periods differ between ICP and GDRFA Dubai, and your file may show a different date. Always check your own ICP or GDRFA record before you rely on this estimate.</li>
@@ -118,7 +118,7 @@
 <footer><div class="inner"><div><h3>UAE Daily Tools</h3><p>Free daily tools for UAE expats.</p></div><div><h3>Tools</h3><p><a href="../gold-rate/">Dubai Gold Rate</a><br><a href="../prayer-times-dubai/">Prayer Times Dubai</a><br><a href="./">Overstay Fine Calculator</a></p></div><div><h3>About</h3><p>Made by Muhammad Ahmad Raza, Rahim Yar Khan, Pakistan.<br>All processing happens in your browser. Estimate only, not legal advice. Last checked 7 Dec 2026.</p></div><div><h3>More</h3><p><a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../privacy-policy.html">Privacy Policy</a> · <a href="../terms-disclaimer.html">Terms &amp; Disclaimer</a><br>© <span id="year">2026</span> UAE Daily Tools</p></div></div></footer>
 <script src="../assets/js/main.js"></script>
 <script>
-var AED_PKR = 75.20, AED_PKR_LABEL = "SBP interbank reference, 21 Dec 2026";
+var AED_PKR = 75.19, AED_PKR_LABEL = "SBP interbank reference, 22 Dec 2026";
 var FINE_PER_DAY = 50;
 function num(id){ var v=parseFloat(document.getElementById(id).value); return isNaN(v)||v<0?0:v; }
 function parseDate(id){
