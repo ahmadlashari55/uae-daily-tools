@@ -1,34 +1,34 @@
 {
   "aed_to_pkr": {
-    "default_rate": 75.19,
+    "default_rate": 75.18,
     "default_rate_note": "SBP interbank reference rate — used for all PKR results on this site.",
-    "interbank": 75.19,
-    "interbank_date": "2026-12-23",
+    "interbank": 75.18,
+    "interbank_date": "2026-12-24",
     "interbank_source": "State Bank of Pakistan (interbank closing rate)",
-    "nbp_date": "2026-12-22",
+    "nbp_date": "2026-12-24",
     "nbp_source": "National Bank of Pakistan rate sheet (TT, up to USD 5,000)",
-    "nbp_tt_buying": 75.17,
-    "nbp_tt_selling": 75.3,
-    "open_market_buying": 76.28,
-    "open_market_date": "2026-12-22",
-    "open_market_selling": 76.91,
+    "nbp_tt_buying": 75.15,
+    "nbp_tt_selling": 75.28,
+    "open_market_buying": 76.42,
+    "open_market_date": "2026-12-24",
+    "open_market_selling": 77.06,
     "open_market_source": "Open market, Exchange Companies Association of Pakistan (ECAP) close",
-    "interbank_date_label": "23 Dec 2026",
+    "interbank_date_label": "24 Dec 2026",
     "remittance_low": 75.24,
     "remittance_high": 75.27,
     "remittance_mid": 75.25,
     "remittance_date": "2026-12-06",
     "remittance_source": "remit.ae provider observations (UAE exchange houses, before fees)",
-    "next_publication_note": "SBP 23 Dec sheet published (USD 276.12; the site's peg figure, USD ÷ 3.6725, rounds to Rs 75.19, unchanged); SBP and NBP publish on business days only, so the next sheet (24 Dec) is expected Thursday night, 24 Dec 2026 at about 23:54 PKT (25 Dec is a public holiday in Pakistan)."
+    "next_publication_note": "SBP 24 Dec sheet published (USD M2M 276.1124; the site's peg figure, USD ÷ 3.6725 = 75.1838, rounds to Rs 75.18; SBP's own AED column is 75.1787, also Rs 75.18); SBP is closed on 25 Dec 2026 (Quaid-e-Azam Day), so the next sheet (28 Dec) is expected Monday night, 28 Dec 2026 at about 23:54 PKT."
   },
   "base_url": "https://ahmadlashari55.github.io/uae-daily-tools/",
   "calculation_version": "1.0",
   "gold": {
     "aed_per_gram": {
-      "24K": 438.75,
-      "22K": 406.25,
-      "21K": 389.5,
-      "18K": 334.0
+      "24K": 438.25,
+      "22K": 405.75,
+      "21K": 389.25,
+      "18K": 333.5
     },
     "source": "Dubai City of Gold (Dubai Jewellery Group board), via MeltValue",
     "source_url": "https://meltvalue.com/ae/gold-price",
@@ -37,8 +37,8 @@
     "spot_source_url": "https://forexuro.com/gold-rate-today-uae",
     "tola_grams": 11.664,
     "type": "Dubai shop reference rate per gram — gold only. Excludes making charges and 5% VAT.",
-    "updated": "2026-12-24T09:10:00+04:00",
-    "updated_label": "24 Dec 2026, 09:10 GST",
+    "updated": "2026-12-25T09:10:00+04:00",
+    "updated_label": "25 Dec 2026, 09:10 GST",
     "vat_note": "In the UAE, 5% VAT applies to the full price of gold jewellery (gold value + making charges). Investment gold of 99%+ purity in bullion form is zero-rated (0%).",
     "vat_percent": 5
   },
@@ -288,37 +288,37 @@
     "rate_percent": 2.5,
     "nisab_gold_grams": 85,
     "nisab_silver_grams": 595,
-    "gold_nisab_aed": 37293.75,
-    "gold_nisab_note": "85 × AED 438.75/g (site gold rate, Dubai shop reference, 24 Dec 2026)",
-    "silver_price_per_gram_aed": 5.02,
-    "silver_nisab_aed": 2986.9,
-    "silver_price_note": "MeltValue fine silver 999, 24 Dec 2026, 11:27 GST — indicative market price. Editable on the page.",
+    "gold_nisab_aed": 37251.25,
+    "gold_nisab_note": "85 × AED 438.25/g (site gold rate, Dubai shop reference, 25 Dec 2026)",
+    "silver_price_per_gram_aed": 5.03,
+    "silver_nisab_aed": 2992.85,
+    "silver_price_note": "MeltValue fine silver 999, 25 Dec 2026, 10:41 GST — indicative market price. Editable on the page.",
     "nisab_default": "gold",
     "nisab_note": "Scholars differ on gold vs silver nisab; page defaults to gold per UAE Awqaf and lets the user switch.",
-    "last_checked": "2026-12-24",
+    "last_checked": "2026-12-25",
     "source": "UAE Awqaf Services Guide 2026 + Al Jazeera zakat explainer 26 Feb 2026",
     "source_url": "https://awqaf.gov.ae/assets/servicesguide/ServicesGuide-EN.pdf"
   },
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "prayer_fallback": {
     "api": "https://api.aladhan.com/v1/timingsByCity",
     "city": "Dubai",
     "country": "United Arab Emirates",
-    "date": "2026-12-24",
-    "date_label": "Thursday, 24 December 2026",
-    "hijri": "15 Rajab 1448",
+    "date": "2026-12-25",
+    "date_label": "Friday, 25 December 2026",
+    "hijri": "16 Rajab 1448",
     "method": "Aladhan method 4 (Umm Al-Qura University, Makkah)",
     "method_id": 4,
-    "note": "Fallback times for 24 Dec 2026, fetched from the Aladhan API (method 4, Umm Al-Qura) for Dubai on 24 Dec 2026. Shown only if the live API cannot be reached. Official UAE prayer times are published by the General Authority of Islamic Affairs (Awqaf); times can differ by a few minutes by mosque and emirate.",
+    "note": "Fallback times for 25 Dec 2026, fetched from the Aladhan API (method 4, Umm Al-Qura) for Dubai on 25 Dec 2026. Shown only if the live API cannot be reached. Official UAE prayer times are published by the General Authority of Islamic Affairs (Awqaf); times can differ by a few minutes by mosque and emirate.",
     "times": {
       "Asr": "15:16",
-      "Dhuhr": "12:18",
-      "Fajr": "05:37",
-      "Imsak": "05:27",
-      "Isha": "19:05",
-      "Maghrib": "17:35",
-      "Sunrise": "07:01",
-      "Sunset": "17:35"
+      "Dhuhr": "12:19",
+      "Fajr": "05:38",
+      "Imsak": "05:28",
+      "Isha": "19:06",
+      "Maghrib": "17:36",
+      "Sunrise": "07:02",
+      "Sunset": "17:36"
     }
   },
   "site": "UAE Daily Tools",
@@ -460,8 +460,18 @@
         "18K": 334.0,
         "note": "09:10 GST fixing"
       }
+      ,
+      {
+        "date": "2026-12-25",
+        "label": "25 Dec 2026",
+        "24K": 438.25,
+        "22K": 405.75,
+        "21K": 389.25,
+        "18K": 333.5,
+        "note": "09:10 GST fixing"
+      }
     ],
-    "gold_note": "Dubai shop reference rate per gram, morning fixing (Dubai City of Gold, via Al Romaizan; 20 Dec checked via MeltValue), recorded from our daily checks. The 17 Dec 2026 entry uses the 04:00 GST fixing; the 18 and 19 Dec 2026 entries use the 09:10 GST board fixing; the 20 Dec 2026 entry is the same board rate, checked 06:00 GST; the 21 Dec 2026 entry uses the 09:10 GST board fixing (MeltValue checked 09:20 GST). 10 Dec 2026 was not recorded on this basis. The 22 Dec 2026 entry uses the 08:40 GST board fixing (MeltValue); the board had earlier shown 437.00/404.75/388.00/332.50 at 00:00 GST the same day. The 23 Dec 2026 entry uses the 09:10 GST board fixing (MeltValue); the board had earlier eased to 432.25/400.25/383.75/329.00 at 21:30 GST on 22 Dec. The 24 Dec 2026 entry uses the 09:10 GST board fixing (MeltValue); the board had earlier shown 434.75/402.50/386.00/330.75 at 00:00 GST and 438.25/405.75/389.25/333.50 at 08:00 GST the same day.",
+    "gold_note": "Dubai shop reference rate per gram, morning fixing (Dubai City of Gold, via Al Romaizan; 20 Dec checked via MeltValue), recorded from our daily checks. The 17 Dec 2026 entry uses the 04:00 GST fixing; the 18 and 19 Dec 2026 entries use the 09:10 GST board fixing; the 20 Dec 2026 entry is the same board rate, checked 06:00 GST; the 21 Dec 2026 entry uses the 09:10 GST board fixing (MeltValue checked 09:20 GST). 10 Dec 2026 was not recorded on this basis. The 22 Dec 2026 entry uses the 08:40 GST board fixing (MeltValue); the board had earlier shown 437.00/404.75/388.00/332.50 at 00:00 GST the same day. The 23 Dec 2026 entry uses the 09:10 GST board fixing (MeltValue); the board had earlier eased to 432.25/400.25/383.75/329.00 at 21:30 GST on 22 Dec. The 24 Dec 2026 entry uses the 09:10 GST board fixing (MeltValue); the board had earlier shown 434.75/402.50/386.00/330.75 at 00:00 GST and 438.25/405.75/389.25/333.50 at 08:00 GST the same day. The 25 Dec 2026 entry uses the 09:10 GST board fixing (MeltValue checked 10:40 GST); the overnight board was 438.50/406.00/389.25/333.75.",
     "aed_to_pkr": [
       {
         "date": "2026-12-04",
@@ -527,6 +537,11 @@
         "date": "2026-12-23",
         "label": "23 Dec 2026",
         "rate": 75.19
+      },
+      {
+        "date": "2026-12-24",
+        "label": "24 Dec 2026",
+        "rate": 75.18
       }
     ],
     "aed_note": "SBP interbank reference rate by SBP sheet date, recorded from our daily checks.",
