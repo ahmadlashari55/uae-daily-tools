@@ -1,3 +1,4 @@
+/* NOTE: pages load main.min.js (minified, 31 Dec 2026). After editing this file, regenerate main.min.js or the change will not go live. */
 /* UAE Daily Tools — shared JS. Vanilla JS, no build step, no server.
    All calculations run in the visitor's browser; nothing is uploaded. */
 (function () {
